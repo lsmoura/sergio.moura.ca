@@ -1,15 +1,28 @@
 <?xml version="1.0"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://sergio.moura.ca</loc>
-    <lastmod>2024-06-21</lastmod>
-    <changefreq>1</changefreq>
-    <priority>0.5</priority>
+    <loc>https://sergio.moura.ca/</loc>
+  </url>
+  <url>
+    <loc>https://sergio.moura.ca/blog/</loc>
+  </url>
+  <url>
+    <loc>https://sergio.moura.ca/blog/permissions-bug-200-ok/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://sergio.moura.ca/about/</loc>
+  </url>
+  <url>
+    <loc>https://sergio.moura.ca/projects/</loc>
+  </url>
+  <url>
+    <loc>https://sergio.moura.ca/work-with-me/</loc>
+  </url>
+  <url>
+    <loc>https://sergio.moura.ca/nfl</loc>
   </url>
   <url>
     <loc>https://sergio.moura.ca/public_key.txt</loc>
-    <lastmod>2018-02-14</lastmod>
-    <changefreq>1</changefreq>
-    <priority>0.5</priority>
   </url>
 </urlset>

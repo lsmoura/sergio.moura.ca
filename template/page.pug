@@ -1,0 +1,9 @@
+extends layout
+include mixins
+
+block content
+  h1= title
+  != html
+  if showEmail
+    p
+      +email

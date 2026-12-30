@@ -1,15 +1,20 @@
 {
   "name": "sergio.moura.ca",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "main": "index.js",
   "repository": "git@sergio-github:lsmoura/sergio.moura.ca.git",
   "author": "Sergio Moura <sergio@moura.ca>",
   "license": "MIT",
   "scripts": {
     "build": "node ./src/index.js",
-    "publish": "surge public/ sergio.moura.ca"
+    "drafts": "node ./src/index.js --drafts",
+    "check": "node ./src/check.js",
+    "publish": "npm run build && npm run check && surge public/ sergio.moura.ca"
   },
   "dependencies": {
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.5",
     "pug": "^3.0.2",
     "xmlbuilder": "^15.1.1"
   }

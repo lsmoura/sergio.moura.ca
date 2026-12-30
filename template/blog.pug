@@ -1,0 +1,9 @@
+extends layout
+include mixins
+
+block content
+  h1 Blog
+  if posts.length
+    +postList(posts)
+  else
+    p The first post is on its way.

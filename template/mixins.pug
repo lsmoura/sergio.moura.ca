@@ -1,0 +1,10 @@
+mixin email
+  span.email-address(data-address=Buffer.from(profile.emailAddress).toString('base64'))
+
+mixin postList(posts)
+  ul.post-list
+    each item in posts
+      li
+        a(href=item.path)= item.title
+        time(datetime=item.isoDate)= item.displayDate
+        p= item.description

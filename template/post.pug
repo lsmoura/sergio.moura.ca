@@ -1,0 +1,18 @@
+extends layout
+include mixins
+
+block content
+  article
+    h1= post.title
+    p.post-date
+      time(datetime=post.isoDate)= post.displayDate
+    != post.html
+  aside.post-end
+    p
+      strong Questions or a story of your own? 
+      | Reply by email: 
+      +email
+    p
+      | Want a second pair of eyes on your login or permissions? 
+      a(href="/work-with-me/") Work with me
+      | .

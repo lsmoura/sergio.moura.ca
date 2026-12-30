@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sergio Moura</title>
+  <id>https://sergio.moura.ca/</id>
+  <link href="https://sergio.moura.ca/"/>
+  <link rel="self" href="https://sergio.moura.ca/feed.xml"/>
+  <updated>2026-12-30T00:00:00Z</updated>
+  <author>
+    <name>Sergio Moura</name>
+  </author>
+  <entry>
+    <title>The permissions bug that returns 200 OK</title>
+    <id>https://sergio.moura.ca/blog/permissions-bug-200-ok/</id>
+    <link href="https://sergio.moura.ca/blog/permissions-bug-200-ok/"/>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>One customer reads another customer's invoice, and nothing in the logs looks wrong. Here's the bug, the one-line fix, and the test that keeps it fixed.</summary>
+    <content type="html">&lt;p&gt;When login breaks, you usually hear about it within minutes. When permissions break, you might not hear about it for months.&lt;/p&gt;
+&lt;p&gt;Here&amp;#39;s a small example. Ana works at Acme. She&amp;#39;s logged in, and she asks for an invoice:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="hljs"&gt;curl &lt;span class="hljs-attr"&gt;-i&lt;/span&gt; &lt;span class="hljs-attr"&gt;-H&lt;/span&gt; &lt;span class="hljs-string"&gt;&amp;quot;Authorization: Bearer ana-token&amp;quot;&lt;/span&gt; localhost:8080/invoices/1002&lt;/code&gt;&lt;/pre&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="hljs"&gt;HTTP/1.1 200 OK
+
+{&amp;quot;id&amp;quot;:&amp;quot;1002&amp;quot;,&amp;quot;tenant&amp;quot;:&amp;quot;globex&amp;quot;,&amp;quot;total&amp;quot;:&amp;quot;$9,900&amp;quot;}&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Valid login, no errors, 200 OK. It&amp;#39;s also a data leak, because invoice 1002 belongs to Globex, a different customer.&lt;/p&gt;
+&lt;h2&gt;Two questions, and we only asked one&lt;/h2&gt;
+&lt;p&gt;This is the handler, slightly shortened:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="hljs"&gt;user, ok := users[token]
+&lt;span class="hljs-keyword"&gt;if&lt;/span&gt; !ok {
+	http.Error(w, &lt;span class="hljs-string"&gt;&amp;quot;please log in&amp;quot;&lt;/span&gt;, http.StatusUnauthorized)
+	&lt;span class="hljs-keyword"&gt;return&lt;/span&gt;
+}
+
+invoice, ok := invoices[r.PathValue(&lt;span class="hljs-string"&gt;&amp;quot;id&amp;quot;&lt;/span&gt;)]
+&lt;span class="hljs-keyword"&gt;if&lt;/span&gt; !ok {
+	http.Error(w, &lt;span class="hljs-string"&gt;&amp;quot;not found&amp;quot;&lt;/span&gt;, http.StatusNotFound)
+	&lt;span class="hljs-keyword"&gt;return&lt;/span&gt;
+}
+json.NewEncoder(w).Encode(invoice)&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The first check asks &amp;quot;are you logged in?&amp;quot; That&amp;#39;s authentication, and it works.&lt;/p&gt;
+&lt;p&gt;Nobody asks &amp;quot;is this yours?&amp;quot; That&amp;#39;s authorization, and it&amp;#39;s missing. All Ana had to do was change 1001 to 1002. The usual name for this is IDOR, short for insecure direct object reference.&lt;/p&gt;
+&lt;p&gt;Hiding the link in the interface doesn&amp;#39;t help. Ana never needed the interface.&lt;/p&gt;
+&lt;h2&gt;Why nobody notices&lt;/h2&gt;
+&lt;p&gt;In one of my past roles, the login flow already existed, and my part was deciding who could see and change what. The hard part about that work is that the bugs are quiet.&lt;/p&gt;
+&lt;p&gt;A bug that blocks the right person gets reported quickly, because someone can&amp;#39;t do their job. A bug that lets the wrong person in looks like success. The page loads, the log shows a normal request, and most monitoring counts it as one more happy customer.&lt;/p&gt;
+&lt;p&gt;So you can&amp;#39;t wait for a complaint. You have to go looking.&lt;/p&gt;
+&lt;h2&gt;Write the test that should fail&lt;/h2&gt;
+&lt;p&gt;Most of us test that the right person gets in. The more valuable test is that the wrong person doesn&amp;#39;t:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="hljs"&gt;{&lt;span class="hljs-string"&gt;&amp;quot;own invoice&amp;quot;&lt;/span&gt;, &lt;span class="hljs-string"&gt;&amp;quot;ana-token&amp;quot;&lt;/span&gt;, &lt;span class="hljs-string"&gt;&amp;quot;1001&amp;quot;&lt;/span&gt;, &lt;span class="hljs-number"&gt;200&lt;/span&gt;},
+{&lt;span class="hljs-string"&gt;&amp;quot;another tenant&amp;#x27;s invoice&amp;quot;&lt;/span&gt;, &lt;span class="hljs-string"&gt;&amp;quot;ana-token&amp;quot;&lt;/span&gt;, &lt;span class="hljs-string"&gt;&amp;quot;1002&amp;quot;&lt;/span&gt;, &lt;span class="hljs-number"&gt;404&lt;/span&gt;},
+{&lt;span class="hljs-string"&gt;&amp;quot;not logged in&amp;quot;&lt;/span&gt;, &lt;span class="hljs-string"&gt;&amp;quot;&amp;quot;&lt;/span&gt;, &lt;span class="hljs-string"&gt;&amp;quot;1001&amp;quot;&lt;/span&gt;, &lt;span class="hljs-number"&gt;401&lt;/span&gt;},&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Before the fix, the middle one fails:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="hljs"&gt;--- FAIL: TestGetInvoice/another_tenant&amp;#x27;s_invoice
+    got 200, want 404&lt;/code&gt;&lt;/pre&gt;
+&lt;h2&gt;The fix&lt;/h2&gt;
+&lt;pre tabindex="0"&gt;&lt;code class="hljs"&gt;&lt;span class="hljs-keyword"&gt;if&lt;/span&gt; !ok || invoice.Tenant != user.Tenant {
+	http.Error(w, &lt;span class="hljs-string"&gt;&amp;quot;not found&amp;quot;&lt;/span&gt;, http.StatusNotFound)
+	&lt;span class="hljs-keyword"&gt;return&lt;/span&gt;
+}&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;If the invoice doesn&amp;#39;t exist, or it isn&amp;#39;t yours, you get the same answer. I return 404 instead of 403 so Ana can&amp;#39;t learn which invoice numbers are real.&lt;/p&gt;
+&lt;h2&gt;In a real system&lt;/h2&gt;
+&lt;p&gt;One line fixes one endpoint. It doesn&amp;#39;t help with the next endpoint, written by someone in a hurry. For that:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Put the tenant in the query.&lt;/strong&gt; &lt;code&gt;WHERE id = $1 AND tenant_id = $2&lt;/code&gt; means another customer&amp;#39;s row never comes back at all.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Let the database back you up.&lt;/strong&gt; PostgreSQL&amp;#39;s row-level security can enforce the same rule even when a query forgets it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Add a &amp;quot;wrong customer&amp;quot; test&lt;/strong&gt; for every endpoint that takes an ID.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2&gt;Try it on your own app&lt;/h2&gt;
+&lt;p&gt;Pick one endpoint, log in as one customer, and change the ID to something that belongs to another. Only do this on a system you&amp;#39;re allowed to test.&lt;/p&gt;
+&lt;p&gt;If you get a 404, good. If you get a 200, you&amp;#39;ve just found the quiet kind of bug.&lt;/p&gt;
+&lt;p&gt;You can &lt;a href="/downloads/permissions-demo.zip"&gt;download the demo&lt;/a&gt; and run it yourself. It needs Go 1.24 or later.&lt;/p&gt;
+</content>
+  </entry>
+</feed>
