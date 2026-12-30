@@ -52,11 +52,11 @@ const render = (template, file, locals) => {
   write(file, html);
 };
 
-// Posts: content/blog/<slug>.md becomes /blog/<slug>/
+// Posts: content/blog/<slug>.markdown becomes /blog/<slug>/
 const posts = fs.readdirSync(path.join(content, 'blog'))
-  .filter((name) => name.endsWith('.md'))
+  .filter((name) => name.endsWith('.markdown'))
   .map((name) => {
-    const slug = path.basename(name, '.md');
+    const slug = path.basename(name, '.markdown');
     const post = readMarkdown(path.join(content, 'blog', name));
     const date = new Date(post.date);
     if (Number.isNaN(date.getTime())) throw new Error(`${name} needs a date`);
@@ -84,9 +84,9 @@ posts.forEach((post) => {
   render('post', `blog/${post.slug}/index.html`, { ...post, post, pagePath: post.path });
 });
 
-// Pages: content/<name>.md becomes /<name>/
-const pages = fs.readdirSync(content).filter((name) => name.endsWith('.md')).map((name) => {
-  const slug = path.basename(name, '.md');
+// Pages: content/<name>.markdown becomes /<name>/
+const pages = fs.readdirSync(content).filter((name) => name.endsWith('.markdown')).map((name) => {
+  const slug = path.basename(name, '.markdown');
   const page = { ...readMarkdown(path.join(content, name)), pagePath: `/${slug}/` };
   render('page', `${slug}/index.html`, page);
   return page;
