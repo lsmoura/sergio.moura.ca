@@ -1,12 +1,10 @@
-window.addEventListener(
-  'DOMContentLoaded',
-  function() {
-    var parentElement = document.getElementById('email-container');
-    var email_address = parentElement.getAttribute('data-address');
-    var linkElement = document.createElement('a');
-    linkElement.innerHTML = atob(email_address);
-    linkElement.setAttribute('href', 'mailto:' + atob(email_address));
-    parentElement.appendChild(linkElement);
-  },
-  false
-);
+// Fills in every element that has a base64 data-address with a mailto link.
+window.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('[data-address]').forEach(function(element) {
+    var address = atob(element.getAttribute('data-address'));
+    var link = document.createElement('a');
+    link.textContent = address;
+    link.href = 'mailto:' + address;
+    element.appendChild(link);
+  });
+});

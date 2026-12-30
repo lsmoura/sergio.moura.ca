@@ -1,0 +1,20 @@
+extends layout
+include mixins
+
+block content
+  h1= profile.headline
+  each entry in profile.intro
+    p= entry
+  p
+    a(href=profile.location.url)
+      i.fas.fa-map-marker(aria-hidden="true")
+      | 
+      span= profile.location.label
+  if posts.length
+    h2 Latest posts
+    +postList(posts)
+    p
+      a(href="/blog/") All posts
+  h2 Get in touch
+  p
+    +email

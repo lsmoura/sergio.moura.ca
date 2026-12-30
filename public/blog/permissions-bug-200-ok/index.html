@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The permissions bug that returns 200 OK | Sergio Moura</title><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="One customer reads another customer's invoice, and nothing in the logs looks wrong. Here's the bug, the one-line fix, and the test that keeps it fixed."><meta name="author" content="Sergio Moura"><link rel="canonical" href="https://sergio.moura.ca/blog/permissions-bug-200-ok/"><meta property="og:url" content="https://sergio.moura.ca/blog/permissions-bug-200-ok/"><meta property="og:site_name" content="Sergio Moura"><meta property="og:type" content="article"><meta property="og:title" content="The permissions bug that returns 200 OK"><meta property="og:description" content="One customer reads another customer's invoice, and nothing in the logs looks wrong. Here's the bug, the one-line fix, and the test that keeps it fixed."><meta property="og:image" content="https://sergio.moura.ca/preview.png"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/site.css"><link rel="stylesheet" href="/css/fontawesome-all.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300&amp;family=Playfair+Display:wght@400;700&amp;display=swap"><link rel="alternate" type="application/atom+xml" title="Sergio Moura" href="/feed.xml"><link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml"><script src="/email.js" defer></script></head><body><header class="site-header"><a class="site-name" href="/">Sergio Moura</a><nav aria-label="Main"><a href="/blog/" aria-current="page">Blog</a><a href="/work-with-me/">Work with me</a><a href="/projects/">Projects</a><a href="/about/">About</a></nav></header><main class="profile-description"><article><h1>The permissions bug that returns 200 OK</h1><p class="post-date"><time datetime="2026-12-30">December 30, 2026</time></p><p>When login breaks, you usually hear about it within minutes. When permissions break, you might not hear about it for months.</p>
+<p>Here&#39;s a small example. Ana works at Acme. She&#39;s logged in, and she asks for an invoice:</p>
+<pre tabindex="0"><code class="hljs">curl <span class="hljs-attr">-i</span> <span class="hljs-attr">-H</span> <span class="hljs-string">&quot;Authorization: Bearer ana-token&quot;</span> localhost:8080/invoices/1002</code></pre>
+<pre tabindex="0"><code class="hljs">HTTP/1.1 200 OK
+
+{&quot;id&quot;:&quot;1002&quot;,&quot;tenant&quot;:&quot;globex&quot;,&quot;total&quot;:&quot;$9,900&quot;}</code></pre>
+<p>Valid login, no errors, 200 OK. It&#39;s also a data leak, because invoice 1002 belongs to Globex, a different customer.</p>
+<h2>Two questions, and we only asked one</h2>
+<p>This is the handler, slightly shortened:</p>
+<pre tabindex="0"><code class="hljs">user, ok := users[token]
+<span class="hljs-keyword">if</span> !ok {
+	http.Error(w, <span class="hljs-string">&quot;please log in&quot;</span>, http.StatusUnauthorized)
+	<span class="hljs-keyword">return</span>
+}
+
+invoice, ok := invoices[r.PathValue(<span class="hljs-string">&quot;id&quot;</span>)]
+<span class="hljs-keyword">if</span> !ok {
+	http.Error(w, <span class="hljs-string">&quot;not found&quot;</span>, http.StatusNotFound)
+	<span class="hljs-keyword">return</span>
+}
+json.NewEncoder(w).Encode(invoice)</code></pre>
+<p>The first check asks &quot;are you logged in?&quot; That&#39;s authentication, and it works.</p>
+<p>Nobody asks &quot;is this yours?&quot; That&#39;s authorization, and it&#39;s missing. All Ana had to do was change 1001 to 1002. The usual name for this is IDOR, short for insecure direct object reference.</p>
+<p>Hiding the link in the interface doesn&#39;t help. Ana never needed the interface.</p>
+<h2>Why nobody notices</h2>
+<p>In one of my past roles, the login flow already existed, and my part was deciding who could see and change what. The hard part about that work is that the bugs are quiet.</p>
+<p>A bug that blocks the right person gets reported quickly, because someone can&#39;t do their job. A bug that lets the wrong person in looks like success. The page loads, the log shows a normal request, and most monitoring counts it as one more happy customer.</p>
+<p>So you can&#39;t wait for a complaint. You have to go looking.</p>
+<h2>Write the test that should fail</h2>
+<p>Most of us test that the right person gets in. The more valuable test is that the wrong person doesn&#39;t:</p>
+<pre tabindex="0"><code class="hljs">{<span class="hljs-string">&quot;own invoice&quot;</span>, <span class="hljs-string">&quot;ana-token&quot;</span>, <span class="hljs-string">&quot;1001&quot;</span>, <span class="hljs-number">200</span>},
+{<span class="hljs-string">&quot;another tenant&#x27;s invoice&quot;</span>, <span class="hljs-string">&quot;ana-token&quot;</span>, <span class="hljs-string">&quot;1002&quot;</span>, <span class="hljs-number">404</span>},
+{<span class="hljs-string">&quot;not logged in&quot;</span>, <span class="hljs-string">&quot;&quot;</span>, <span class="hljs-string">&quot;1001&quot;</span>, <span class="hljs-number">401</span>},</code></pre>
+<p>Before the fix, the middle one fails:</p>
+<pre tabindex="0"><code class="hljs">--- FAIL: TestGetInvoice/another_tenant&#x27;s_invoice
+    got 200, want 404</code></pre>
+<h2>The fix</h2>
+<pre tabindex="0"><code class="hljs"><span class="hljs-keyword">if</span> !ok || invoice.Tenant != user.Tenant {
+	http.Error(w, <span class="hljs-string">&quot;not found&quot;</span>, http.StatusNotFound)
+	<span class="hljs-keyword">return</span>
+}</code></pre>
+<p>If the invoice doesn&#39;t exist, or it isn&#39;t yours, you get the same answer. I return 404 instead of 403 so Ana can&#39;t learn which invoice numbers are real.</p>
+<h2>In a real system</h2>
+<p>One line fixes one endpoint. It doesn&#39;t help with the next endpoint, written by someone in a hurry. For that:</p>
+<ol>
+<li><strong>Put the tenant in the query.</strong> <code>WHERE id = $1 AND tenant_id = $2</code> means another customer&#39;s row never comes back at all.</li>
+<li><strong>Let the database back you up.</strong> PostgreSQL&#39;s row-level security can enforce the same rule even when a query forgets it.</li>
+<li><strong>Add a &quot;wrong customer&quot; test</strong> for every endpoint that takes an ID.</li>
+</ol>
+<h2>Try it on your own app</h2>
+<p>Pick one endpoint, log in as one customer, and change the ID to something that belongs to another. Only do this on a system you&#39;re allowed to test.</p>
+<p>If you get a 404, good. If you get a 200, you&#39;ve just found the quiet kind of bug.</p>
+<p>You can <a href="/downloads/permissions-demo.zip">download the demo</a> and run it yourself. It needs Go 1.24 or later.</p>
+</article><aside class="post-end"><p><strong>Questions or a story of your own? </strong>Reply by email: <span class="email-address" data-address="c2VyZ2lvQG1vdXJhLmNh"></span></p><p>Want a second pair of eyes on your login or permissions? <a href="/work-with-me/">Work with me</a>.</p></aside></main><footer class="site-footer"><ul class="whereabouts"><li><a href="https://linkedin.com/in/luissergiomoura"><i class="fab fa-linkedin" aria-hidden="true"></i><span>Sergio Moura</span></a></li><li><a href="https://github.com/lsmoura"><i class="fab fa-github" aria-hidden="true"></i><span>lsmoura</span></a></li><li><a href="/feed.xml">RSS</a></li></ul></footer></body></html>

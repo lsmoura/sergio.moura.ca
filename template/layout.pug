@@ -1,52 +1,41 @@
 doctype html
-head
-  meta(charset="utf-8")
-  title Sergio Moura
-  meta(name="viewport",content="width=device-width, initial-scale=1.0")
-  meta(name="description",content=author + " personal profile information with email, social links and references")
-  meta(name="keywords",content="Profile,User Profile,References,Social,Contact")
-  meta(name="author",content=author)
-  link(rel="stylesheet",href="css/style.css",type="text/css")
-  link(rel="stylesheet",href="css/fontawesome-all.min.css",type="text/css")
-  link(rel="stylesheet",href="https://fonts.googleapis.com/css?family=Lato:300|Playfair+Display:400,700")
-  script(type="application/javascript",src="email.js")
-  script(async,src="https://www.googletagmanager.com/gtag/js?id=" + analyticsId)
-  script
-    | window.dataLayer = window.dataLayer || [];
-    | function gtag(){dataLayer.push(arguments);}
-    | gtag('js', new Date());
-    |
-    =`gtag('config', '${analyticsId}');`
-  link(rel="sitemap",type="application/xml",title="Sitemap",href="sitemap.xml")
-body
-  h1.name= author
-  if emailAddress
-    h2#email-container.email(data-address=Buffer.from(emailAddress).toString('base64'))
-
-  .profile-description
-    each entry in description
-      p= entry
-    if location
-      p
-        a(href=location.url,target="_blank")
-          i.fas.fa-map-marker
-          | 
-          span= location.label
-
-  if social
-    ul.whereabouts
-      each entry in social
+html(lang="en")
+  head
+    meta(charset="utf-8")
+    title= pagePath === '/' ? title : `${title} | ${profile.author}`
+    meta(name="viewport",content="width=device-width, initial-scale=1.0")
+    meta(name="description",content=description)
+    meta(name="author",content=profile.author)
+    if pagePath
+      link(rel="canonical",href=url(pagePath))
+      meta(property="og:url",content=url(pagePath))
+    meta(property="og:site_name",content=profile.author)
+    meta(property="og:type",content=post ? "article" : "website")
+    meta(property="og:title",content=title)
+    meta(property="og:description",content=description)
+    meta(property="og:image",content=url((post && post.image) || '/preview.png'))
+    meta(name="twitter:card",content="summary_large_image")
+    link(rel="stylesheet",href="/css/style.css")
+    link(rel="stylesheet",href="/css/site.css")
+    link(rel="stylesheet",href="/css/fontawesome-all.min.css")
+    link(rel="stylesheet",href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:wght@400;700&display=swap")
+    link(rel="alternate",type="application/atom+xml",title=profile.author,href="/feed.xml")
+    link(rel="sitemap",type="application/xml",title="Sitemap",href="/sitemap.xml")
+    script(src="/email.js",defer)
+  body
+    header.site-header
+      a.site-name(href="/")= profile.author
+      nav(aria-label="Main")
+        each item in profile.menu
+          a(href=item.url,aria-current=(pagePath && pagePath.startsWith(item.url)) ? "page" : false)= item.label
+    main.profile-description
+      block content
+    footer.site-footer
+      ul.whereabouts
+        each entry in profile.social
+          li
+            a(href=entry.url)
+              i(class="fab fa-" + entry.iconName,aria-hidden="true")
+              span= entry.label
         li
-          a(href=entry.url)
-            i(class="fab fa-" + entry.iconName)
-            span= entry.label
-            
-  ul.whereabouts
-    li
-      a(href="https://keybase.io/lsmoura") Keybase
-    li
-      span GPG public Key
-      a(href="public_key.txt") 0x756B861E641D73D8
-  ul.whereabouts
-    li
-      a(href="nfl") NFL calendars
+          a(href="/feed.xml") RSS
