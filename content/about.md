@@ -4,7 +4,7 @@ description: Sergio Moura is a backend engineer and tech lead in London, Ontario
 showEmail: true
 ---
 
-I'm a backend engineer and tech lead in London, Ontario, Canada. I've been building software for over 20 years, and I've stayed hands-on in the code while leading teams.
+I'm a backend engineer and tech lead in London, Ontario, Canada. I've been building software for over 20 years, and I've kept writing code while leading teams.
 
 I work mostly on backend and distributed systems: Go, gRPC, Node.js and TypeScript, with PostgreSQL, MySQL and BigQuery behind them. I've also built plenty of React along the way.
 
