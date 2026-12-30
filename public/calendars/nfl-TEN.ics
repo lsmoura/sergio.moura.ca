@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401874392@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260814T010000Z
+DTEND:20260814T040000Z
+SUMMARY:Tennessee Titans at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Tennessee Titans at San Francisco 49ers\nBroadcast:\nVenue:Levi's Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873297@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260824T000000Z
+DTEND:20260824T030000Z
+SUMMARY:Seattle Seahawks at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Seattle Seahawks at Tennessee Titans\nBroadcast:\nVenue:Nissan Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401874394@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T220000Z
+DTEND:20260830T010000Z
+SUMMARY:Chicago Bears at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Chicago Bears at Tennessee Titans\nBroadcast:\nVenue:Nissan Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872924@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:New York Jets at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:New York Jets at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872924/jets-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872924/jets-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401872939@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Philadelphia Eagles at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Philadelphia Eagles at Tennessee Titans\nBroadcast:FOX\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872939/eagles-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872939/eagles-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401872956@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Tennessee Titans at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Tennessee Titans at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872956/titans-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872956/titans-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401872973@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Tennessee Titans at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Tennessee Titans at Baltimore Ravens\nBroadcast:CBS\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872973/titans-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872973/titans-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401872984@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Houston Texans at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Houston Texans at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872984/texans-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872984/texans-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873003@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Tennessee Titans at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Tennessee Titans at Indianapolis Colts\nBroadcast:FOX\nVenue:Lucas Oil Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873003/titans-colts
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873003/titans-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:401873013@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Cleveland Browns at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Cleveland Browns at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873013/browns-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873013/browns-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873031@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Tennessee Titans at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Tennessee Titans at Cincinnati Bengals\nBroadcast:CBS\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873031/titans-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873031/titans-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873057@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Jacksonville Jaguars at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Jacksonville Jaguars at Tennessee Titans\nBroadcast:FOX\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873057/jaguars-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873057/jaguars-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873073@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Tennessee Titans at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Tennessee Titans at Dallas Cowboys\nBroadcast:FOX\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873073/titans-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873073/titans-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873090@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T210500Z
+DTEND:20261130T000500Z
+SUMMARY:Tennessee Titans at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Tennessee Titans at Jacksonville Jaguars\nBroadcast:CBS\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873090/titans-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873090/titans-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873102@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Washington Commanders at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Washington Commanders at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873117@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Tennessee Titans at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Tennessee Titans at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873117/titans-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873117/titans-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873131@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Indianapolis Colts at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Indianapolis Colts at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873131/colts-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873152@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T210500Z
+DTEND:20261228T000500Z
+SUMMARY:Tennessee Titans at Las Vegas Raiders
+LOCATION:Allegiant Stadium\, Paradise\, NV
+DESCRIPTION:Tennessee Titans at Las Vegas Raiders\nBroadcast:FOX\nVenue:Allegiant Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873152/titans-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873166@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Pittsburgh Steelers at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Pittsburgh Steelers at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873187@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Tennessee Titans at Houston Texans
+LOCATION:NRG Stadium\, Houston\, TX
+DESCRIPTION:Tennessee Titans at Houston Texans\nBroadcast:\nVenue:NRG Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873187/titans-texans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873187/titans-texans
+END:VEVENT
+END:VCALENDAR

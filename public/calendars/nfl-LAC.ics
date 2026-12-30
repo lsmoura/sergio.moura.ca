@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873274@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260814T000000Z
+DTEND:20260814T030000Z
+SUMMARY:Los Angeles Chargers at Houston Texans
+LOCATION:NRG Stadium\, Houston\, TX
+DESCRIPTION:Los Angeles Chargers at Houston Texans\nBroadcast:\nVenue:NRG Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873285@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260821T020000Z
+DTEND:20260821T050000Z
+SUMMARY:San Francisco 49ers at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:San Francisco 49ers at Los Angeles Chargers\nBroadcast:\nVenue:SoFi Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873300@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T020000Z
+DTEND:20260828T050000Z
+SUMMARY:Los Angeles Rams at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Los Angeles Rams at Los Angeles Chargers\nBroadcast:\nVenue:SoFi Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872926@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T202500Z
+DTEND:20260913T232500Z
+SUMMARY:Arizona Cardinals at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Arizona Cardinals at Los Angeles Chargers\nBroadcast:CBS\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872926/cardinals-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872926/cardinals-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872941@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T200500Z
+DTEND:20260920T230500Z
+SUMMARY:Las Vegas Raiders at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Las Vegas Raiders at Los Angeles Chargers\nBroadcast:CBS\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872941/raiders-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872941/raiders-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872953@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Los Angeles Chargers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Los Angeles Chargers at Buffalo Bills\nBroadcast:FOX\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872953/chargers-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872953/chargers-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401872977@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T202500Z
+DTEND:20261004T232500Z
+SUMMARY:Los Angeles Chargers at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Los Angeles Chargers at Seattle Seahawks\nBroadcast:CBS\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401872977/chargers-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872977/chargers-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401872989@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T200500Z
+DTEND:20261011T230500Z
+SUMMARY:Denver Broncos at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Denver Broncos at Los Angeles Chargers\nBroadcast:CBS\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872989/broncos-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872989/broncos-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873006@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T202500Z
+DTEND:20261018T232500Z
+SUMMARY:Los Angeles Chargers at Kansas City Chiefs
+LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:Los Angeles Chargers at Kansas City Chiefs\nBroadcast:CBS\nVenue:GEHA Field at Arrowhead Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873006/chargers-chiefs
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873006/chargers-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:401873032@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T210500Z
+DTEND:20261102T000500Z
+SUMMARY:Los Angeles Chargers at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Los Angeles Chargers at Los Angeles Rams\nBroadcast:FOX\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873032/chargers-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873032/chargers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873046@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T210500Z
+DTEND:20261109T000500Z
+SUMMARY:Houston Texans at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Houston Texans at Los Angeles Chargers\nBroadcast:CBS\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873046/texans-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873046/texans-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873065@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261117T011500Z
+DTEND:20261117T041500Z
+SUMMARY:Los Angeles Chargers at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Los Angeles Chargers at Baltimore Ravens\nBroadcast:ESPN\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873065/chargers-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873065/chargers-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401873074@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T210500Z
+DTEND:20261123T000500Z
+SUMMARY:New York Jets at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New York Jets at Los Angeles Chargers\nBroadcast:FOX\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873074/jets-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873074/jets-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873093@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261130T012000Z
+DTEND:20261130T042000Z
+SUMMARY:New England Patriots at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New England Patriots at Los Angeles Chargers\nBroadcast:NBC\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873101@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Los Angeles Chargers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Los Angeles Chargers at Tampa Bay Buccaneers\nBroadcast:CBS\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873118@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T210500Z
+DTEND:20261214T000500Z
+SUMMARY:Los Angeles Chargers at Las Vegas Raiders
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Los Angeles Chargers at Las Vegas Raiders\nBroadcast:CBS\nVenue:Allegiant Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873124@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261218T011500Z
+DTEND:20261218T041500Z
+SUMMARY:San Francisco 49ers at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:San Francisco 49ers at Los Angeles Chargers\nBroadcast:Prime Video\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873150@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T180000Z
+DTEND:20261227T210000Z
+SUMMARY:Los Angeles Chargers at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Los Angeles Chargers at Miami Dolphins\nBroadcast:FOX\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873158@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T050000Z
+DTEND:20270103T080000Z
+SUMMARY:Kansas City Chiefs at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Kansas City Chiefs at Los Angeles Chargers\nBroadcast:\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873158/chiefs-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873179@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Los Angeles Chargers at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Los Angeles Chargers at Denver Broncos\nBroadcast:\nVenue:Empower Field at Mile High\nhttps://www.espn.com/nfl/game/_/gameId/401873179/chargers-broncos
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873179/chargers-broncos
+END:VEVENT
+END:VCALENDAR

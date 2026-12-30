@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873272@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260813T230000Z
+DTEND:20260814T020000Z
+SUMMARY:Detroit Lions at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Detroit Lions at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873289@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T230000Z
+DTEND:20260823T020000Z
+SUMMARY:Chicago Bears at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Chicago Bears at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873301@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T000000Z
+DTEND:20260829T030000Z
+SUMMARY:Cincinnati Bengals at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Cincinnati Bengals at Philadelphia Eagles\nBroadcast:\nVenue:Lincoln Financial Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872925@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Tampa Bay Buccaneers at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Tampa Bay Buccaneers at Cincinnati Bengals\nBroadcast:FOX\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872925/buccaneers-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872925/buccaneers-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401872934@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Cincinnati Bengals at Houston Texans
+LOCATION:NRG Stadium\, Houston\, TX
+DESCRIPTION:Cincinnati Bengals at Houston Texans\nBroadcast:CBS\nVenue:NRG Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872934/bengals-texans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872934/bengals-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:401872950@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Cincinnati Bengals at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Cincinnati Bengals at Pittsburgh Steelers\nBroadcast:CBS\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872950/bengals-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872950/bengals-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872969@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Jacksonville Jaguars at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Jacksonville Jaguars at Cincinnati Bengals\nBroadcast:CBS\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872969/jaguars-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872969/jaguars-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401872982@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Cincinnati Bengals at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Cincinnati Bengals at Miami Dolphins\nBroadcast:FOX\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872982/bengals-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872982/bengals-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873012@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Cincinnati Bengals at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Cincinnati Bengals at Baltimore Ravens\nBroadcast:CBS\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873012/bengals-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873012/bengals-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401873031@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Tennessee Titans at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Tennessee Titans at Cincinnati Bengals\nBroadcast:CBS\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873031/titans-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873031/titans-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873038@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T143000Z
+DTEND:20261108T173000Z
+SUMMARY:Cincinnati Bengals at Atlanta Falcons
+LOCATION:Santiago BernabÃ©u\, Madrid\, 
+DESCRIPTION:Cincinnati Bengals at Atlanta Falcons\nBroadcast:NFL Net\nVenue:Santiago BernabÃ©u\nhttps://www.espn.com/nfl/game/_/gameId/401873038/bengals-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873038/bengals-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873064@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261116T012000Z
+DTEND:20261116T042000Z
+SUMMARY:Pittsburgh Steelers at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Pittsburgh Steelers at Cincinnati Bengals\nBroadcast:NBC\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873064/steelers-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873064/steelers-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873078@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261124T011500Z
+DTEND:20261124T041500Z
+SUMMARY:Cincinnati Bengals at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Cincinnati Bengals at Washington Commanders\nBroadcast:ESPN\nVenue:Northwest Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873078/bengals-commanders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873078/bengals-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873087@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:New Orleans Saints at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:New Orleans Saints at Cincinnati Bengals\nBroadcast:CBS\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873097@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Cincinnati Bengals at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Cincinnati Bengals at Cleveland Browns\nBroadcast:CBS\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873119@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T212500Z
+DTEND:20261214T002500Z
+SUMMARY:Kansas City Chiefs at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Kansas City Chiefs at Cincinnati Bengals\nBroadcast:FOX\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873119/chiefs-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873129@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Cincinnati Bengals at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Cincinnati Bengals at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873145@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T050000Z
+DTEND:20261227T080000Z
+SUMMARY:Cincinnati Bengals at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Cincinnati Bengals at Indianapolis Colts\nBroadcast:\nVenue:Lucas Oil Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873145/bengals-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:401873156@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270101T011500Z
+DTEND:20270101T041500Z
+SUMMARY:Baltimore Ravens at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Baltimore Ravens at Cincinnati Bengals\nBroadcast:Prime Video\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873174@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Cleveland Browns at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Cleveland Browns at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873174/browns-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873174/browns-bengals
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873277@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260814T230000Z
+DTEND:20260815T020000Z
+SUMMARY:Miami Dolphins at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Miami Dolphins at Washington Commanders\nBroadcast:\nVenue:Northwest Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873292@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T200000Z
+DTEND:20260822T230000Z
+SUMMARY:New York Giants at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New York Giants at Miami Dolphins\nBroadcast:\nVenue:Hard Rock Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873304@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T230000Z
+DTEND:20260829T020000Z
+SUMMARY:Atlanta Falcons at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Atlanta Falcons at Miami Dolphins\nBroadcast:\nVenue:Hard Rock Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872928@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T202500Z
+DTEND:20260913T232500Z
+SUMMARY:Miami Dolphins at Las Vegas Raiders
+LOCATION:Allegiant Stadium\, Paradise\, NV
+DESCRIPTION:Miami Dolphins at Las Vegas Raiders\nBroadcast:FOX\nVenue:Allegiant Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872928/dolphins-raiders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872928/dolphins-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:401872942@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T202500Z
+DTEND:20260920T232500Z
+SUMMARY:Miami Dolphins at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Miami Dolphins at San Francisco 49ers\nBroadcast:FOX\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872942/dolphins-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872942/dolphins-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872952@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Kansas City Chiefs at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Kansas City Chiefs at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872952/chiefs-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872952/chiefs-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401872974@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T200500Z
+DTEND:20261004T230500Z
+SUMMARY:Miami Dolphins at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Miami Dolphins at Minnesota Vikings\nBroadcast:FOX\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872974/dolphins-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872974/dolphins-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401872982@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Cincinnati Bengals at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Cincinnati Bengals at Miami Dolphins\nBroadcast:FOX\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872982/bengals-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872982/bengals-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873015@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Miami Dolphins at New York Jets
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Miami Dolphins at New York Jets\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873015/dolphins-jets
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873015/dolphins-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:401873034@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T212500Z
+DTEND:20261102T002500Z
+SUMMARY:New England Patriots at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New England Patriots at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873034/patriots-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873034/patriots-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873042@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Detroit Lions at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Detroit Lions at Miami Dolphins\nBroadcast:FOX\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873042/lions-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873042/lions-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873059@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Miami Dolphins at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Miami Dolphins at Indianapolis Colts\nBroadcast:CBS\nVenue:Lucas Oil Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873059/dolphins-colts
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873059/dolphins-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:401873070@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Miami Dolphins at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Miami Dolphins at Buffalo Bills\nBroadcast:FOX\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873070/dolphins-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873070/dolphins-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401873089@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:New York Jets at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New York Jets at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873089/jets-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873089/jets-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873103@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T210500Z
+DTEND:20261207T000500Z
+SUMMARY:Miami Dolphins at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Miami Dolphins at Denver Broncos\nBroadcast:FOX\nVenue:Empower Field at Mile High\nhttps://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873103/dolphins-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:401873111@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Chicago Bears at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Chicago Bears at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873133@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Miami Dolphins at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Miami Dolphins at Green Bay Packers\nBroadcast:FOX\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873150@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T180000Z
+DTEND:20261227T210000Z
+SUMMARY:Los Angeles Chargers at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Los Angeles Chargers at Miami Dolphins\nBroadcast:FOX\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873150/chargers-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873161@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Buffalo Bills at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Buffalo Bills at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873180@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Miami Dolphins at New England Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Miami Dolphins at New England Patriots\nBroadcast:\nVenue:Gillette Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873180/dolphins-patriots
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873180/dolphins-patriots
+END:VEVENT
+END:VCALENDAR

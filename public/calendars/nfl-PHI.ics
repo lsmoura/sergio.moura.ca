@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873284@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T230000Z
+DTEND:20260816T020000Z
+SUMMARY:Philadelphia Eagles at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Philadelphia Eagles at Baltimore Ravens\nBroadcast:\nVenue:M&T Bank Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873293@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T230000Z
+DTEND:20260823T020000Z
+SUMMARY:Philadelphia Eagles at New England Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Philadelphia Eagles at New England Patriots\nBroadcast:\nVenue:Gillette Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873301@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T000000Z
+DTEND:20260829T030000Z
+SUMMARY:Cincinnati Bengals at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Cincinnati Bengals at Philadelphia Eagles\nBroadcast:\nVenue:Lincoln Financial Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872929@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T202500Z
+DTEND:20260913T232500Z
+SUMMARY:Washington Commanders at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Washington Commanders at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401872929/commanders-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872929/commanders-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401872939@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Philadelphia Eagles at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Philadelphia Eagles at Tennessee Titans\nBroadcast:FOX\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872939/eagles-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872939/eagles-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401872963@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260929T001500Z
+DTEND:20260929T031500Z
+SUMMARY:Philadelphia Eagles at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Philadelphia Eagles at Chicago Bears\nBroadcast:ESPN/ABC\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401872970@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Los Angeles Rams at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Los Angeles Rams at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401872970/rams-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872970/rams-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401872981@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T133000Z
+DTEND:20261011T163000Z
+SUMMARY:Philadelphia Eagles at Jacksonville Jaguars
+LOCATION:Tottenham Hotspur Stadium\, London\, 
+DESCRIPTION:Philadelphia Eagles at Jacksonville Jaguars\nBroadcast:NFL Net\nVenue:Tottenham Hotspur Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401872998@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Carolina Panthers at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Carolina Panthers at Philadelphia Eagles\nBroadcast:CBS\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401872998/panthers-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872998/panthers-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873009@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261027T001500Z
+DTEND:20261027T031500Z
+SUMMARY:Dallas Cowboys at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Dallas Cowboys at Philadelphia Eagles\nBroadcast:ESPN/ABC\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873009/cowboys-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873009/cowboys-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873035@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261102T012000Z
+DTEND:20261102T042000Z
+SUMMARY:Philadelphia Eagles at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Philadelphia Eagles at Washington Commanders\nBroadcast:NBC\nVenue:Northwest Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873044@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:New York Giants at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:New York Giants at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873044/giants-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873044/giants-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873076@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T212500Z
+DTEND:20261123T002500Z
+SUMMARY:Pittsburgh Steelers at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Pittsburgh Steelers at Philadelphia Eagles\nBroadcast:CBS\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873080@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T213000Z
+DTEND:20261127T003000Z
+SUMMARY:Philadelphia Eagles at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Philadelphia Eagles at Dallas Cowboys\nBroadcast:FOX\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873104@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T210500Z
+DTEND:20261207T000500Z
+SUMMARY:Philadelphia Eagles at Arizona Cardinals
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Philadelphia Eagles at Arizona Cardinals\nBroadcast:FOX\nVenue:State Farm Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873104/eagles-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873114@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Indianapolis Colts at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Indianapolis Colts at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873114/colts-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873125@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261219T220000Z
+DTEND:20261220T010000Z
+SUMMARY:Seattle Seahawks at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Seattle Seahawks at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873140@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261225T011500Z
+DTEND:20261225T041500Z
+SUMMARY:Houston Texans at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Houston Texans at Philadelphia Eagles\nBroadcast:Prime Video\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873140/texans-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873170@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270104T012000Z
+DTEND:20270104T042000Z
+SUMMARY:Philadelphia Eagles at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nBroadcast:NBC\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873182@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Philadelphia Eagles at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Philadelphia Eagles at New York Giants\nBroadcast:\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants
+END:VEVENT
+END:VCALENDAR

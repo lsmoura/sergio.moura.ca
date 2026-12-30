@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873275@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260813T230000Z
+DTEND:20260814T020000Z
+SUMMARY:Green Bay Packers at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Green Bay Packers at Pittsburgh Steelers\nBroadcast:\nVenue:Acrisure Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873288@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260821T230000Z
+DTEND:20260822T020000Z
+SUMMARY:New York Jets at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:New York Jets at Pittsburgh Steelers\nBroadcast:\nVenue:Acrisure Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873298@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260827T230000Z
+DTEND:20260828T020000Z
+SUMMARY:Pittsburgh Steelers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Pittsburgh Steelers at Buffalo Bills\nBroadcast:\nVenue:Highmark Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872658@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Atlanta Falcons at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Atlanta Falcons at Pittsburgh Steelers\nBroadcast:FOX\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872658/falcons-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872658/falcons-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872946@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Pittsburgh Steelers at New England Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Pittsburgh Steelers at New England Patriots\nBroadcast:CBS\nVenue:Gillette Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872946/steelers-patriots
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872946/steelers-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:401872950@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Cincinnati Bengals at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Cincinnati Bengals at Pittsburgh Steelers\nBroadcast:CBS\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872950/bengals-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872950/bengals-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872964@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261002T001500Z
+DTEND:20261002T031500Z
+SUMMARY:Pittsburgh Steelers at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Pittsburgh Steelers at Cleveland Browns\nBroadcast:Prime Video\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401872964/steelers-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872964/steelers-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401872985@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Indianapolis Colts at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Indianapolis Colts at Pittsburgh Steelers\nBroadcast:CBS\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872985/colts-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872985/colts-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873002@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Pittsburgh Steelers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Pittsburgh Steelers at Tampa Bay Buccaneers\nBroadcast:CBS\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873002/steelers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873002/steelers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873011@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T133000Z
+DTEND:20261025T163000Z
+SUMMARY:Pittsburgh Steelers at New Orleans Saints
+LOCATION:Stade de France\, Saint-Denis\, 
+DESCRIPTION:Pittsburgh Steelers at New Orleans Saints\nBroadcast:NFL Net\nVenue:Stade de France\nhttps://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873027@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Cleveland Browns at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Cleveland Browns at Pittsburgh Steelers\nBroadcast:CBS\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873027/browns-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873027/browns-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873064@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261116T012000Z
+DTEND:20261116T042000Z
+SUMMARY:Pittsburgh Steelers at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Pittsburgh Steelers at Cincinnati Bengals\nBroadcast:NBC\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873064/steelers-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873064/steelers-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873076@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T212500Z
+DTEND:20261123T002500Z
+SUMMARY:Pittsburgh Steelers at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Pittsburgh Steelers at Philadelphia Eagles\nBroadcast:CBS\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873076/steelers-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873083@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261127T200000Z
+DTEND:20261127T230000Z
+SUMMARY:Denver Broncos at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Denver Broncos at Pittsburgh Steelers\nBroadcast:Prime Video\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873107@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261207T012000Z
+DTEND:20261207T042000Z
+SUMMARY:Houston Texans at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Houston Texans at Pittsburgh Steelers\nBroadcast:NBC\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873107/texans-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873107/texans-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873123@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261215T011500Z
+DTEND:20261215T041500Z
+SUMMARY:Pittsburgh Steelers at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Pittsburgh Steelers at Jacksonville Jaguars\nBroadcast:ESPN\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873128@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Baltimore Ravens at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Baltimore Ravens at Pittsburgh Steelers\nBroadcast:CBS\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873144@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T050000Z
+DTEND:20261227T080000Z
+SUMMARY:Carolina Panthers at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Carolina Panthers at Pittsburgh Steelers\nBroadcast:\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873166@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Pittsburgh Steelers at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Pittsburgh Steelers at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873166/steelers-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873183@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Pittsburgh Steelers at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Pittsburgh Steelers at Baltimore Ravens\nBroadcast:\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873183/steelers-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873183/steelers-ravens
+END:VEVENT
+END:VCALENDAR

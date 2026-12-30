@@ -1,0 +1,213 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873297@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260824T000000Z
+DTEND:20260824T030000Z
+SUMMARY:Seattle Seahawks at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Seattle Seahawks at Tennessee Titans\nBroadcast:\nVenue:Nissan Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872930@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260914T002000Z
+DTEND:20260914T032000Z
+SUMMARY:Dallas Cowboys at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Dallas Cowboys at New York Giants\nBroadcast:NBC\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872930/cowboys-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872930/cowboys-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401872945@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260921T002000Z
+DTEND:20260921T032000Z
+SUMMARY:Indianapolis Colts at Kansas City Chiefs
+LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:Indianapolis Colts at Kansas City Chiefs\nBroadcast:NBC\nVenue:GEHA Field at Arrowhead Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872945/colts-chiefs
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872945/colts-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:401872962@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260928T002000Z
+DTEND:20260928T032000Z
+SUMMARY:Los Angeles Rams at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Los Angeles Rams at Denver Broncos\nBroadcast:NBC\nVenue:Empower Field at Mile High\nhttps://www.espn.com/nfl/game/_/gameId/401872962/rams-broncos
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872962/rams-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:401872978@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261005T002000Z
+DTEND:20261005T032000Z
+SUMMARY:Detroit Lions at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Detroit Lions at Carolina Panthers\nBroadcast:NBC\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872993@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261012T002000Z
+DTEND:20261012T032000Z
+SUMMARY:Baltimore Ravens at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Baltimore Ravens at Atlanta Falcons\nBroadcast:NBC\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872993/ravens-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872993/ravens-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873007@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261019T002000Z
+DTEND:20261019T032000Z
+SUMMARY:Dallas Cowboys at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Dallas Cowboys at Green Bay Packers\nBroadcast:NBC\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873007/cowboys-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873007/cowboys-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873022@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261026T002000Z
+DTEND:20261026T032000Z
+SUMMARY:Kansas City Chiefs at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Kansas City Chiefs at Seattle Seahawks\nBroadcast:NBC\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401873022/chiefs-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873022/chiefs-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401873035@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261102T012000Z
+DTEND:20261102T042000Z
+SUMMARY:Philadelphia Eagles at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Philadelphia Eagles at Washington Commanders\nBroadcast:NBC\nVenue:Northwest Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873035/eagles-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873050@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261109T012000Z
+DTEND:20261109T042000Z
+SUMMARY:Tampa Bay Buccaneers at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Tampa Bay Buccaneers at Chicago Bears\nBroadcast:NBC\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873050/buccaneers-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873050/buccaneers-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873064@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261116T012000Z
+DTEND:20261116T042000Z
+SUMMARY:Pittsburgh Steelers at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Pittsburgh Steelers at Cincinnati Bengals\nBroadcast:NBC\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873064/steelers-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873064/steelers-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873077@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261123T012000Z
+DTEND:20261123T042000Z
+SUMMARY:Minnesota Vikings at San Francisco 49ers
+LOCATION:Estadio Banorte\, Mexico City\, 
+DESCRIPTION:Minnesota Vikings at San Francisco 49ers\nBroadcast:NBC\nVenue:Estadio Banorte\nhttps://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873093@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261130T012000Z
+DTEND:20261130T042000Z
+SUMMARY:New England Patriots at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New England Patriots at Los Angeles Chargers\nBroadcast:NBC\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873107@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261207T012000Z
+DTEND:20261207T042000Z
+SUMMARY:Houston Texans at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Houston Texans at Pittsburgh Steelers\nBroadcast:NBC\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873107/texans-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873107/texans-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873122@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261214T012000Z
+DTEND:20261214T042000Z
+SUMMARY:Buffalo Bills at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Buffalo Bills at Green Bay Packers\nBroadcast:NBC\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873122/bills-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873138@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261221T012000Z
+DTEND:20261221T042000Z
+SUMMARY:Detroit Lions at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Detroit Lions at Minnesota Vikings\nBroadcast:NBC\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873154@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261228T012000Z
+DTEND:20261228T042000Z
+SUMMARY:Jacksonville Jaguars at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nBroadcast:NBC\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873170@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270104T012000Z
+DTEND:20270104T042000Z
+SUMMARY:Philadelphia Eagles at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nBroadcast:NBC\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872915@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270118T050000Z
+DTEND:20270118T080000Z
+SUMMARY:TBD at TBD
+LOCATION:\, \, 
+DESCRIPTION:TBD at TBD\nBroadcast:\nVenue:\n
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

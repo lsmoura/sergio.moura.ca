@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873281@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T200000Z
+DTEND:20260815T230000Z
+SUMMARY:Jacksonville Jaguars at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Jacksonville Jaguars at New Orleans Saints\nBroadcast:\nVenue:Caesars Superdome\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873290@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T200000Z
+DTEND:20260822T230000Z
+SUMMARY:New Orleans Saints at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New Orleans Saints at Los Angeles Rams\nBroadcast:\nVenue:SoFi Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401874048@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T000000Z
+DTEND:20260829T030000Z
+SUMMARY:New Orleans Saints at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:New Orleans Saints at Dallas Cowboys\nBroadcast:\nVenue:AT&T Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872923@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:New Orleans Saints at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New Orleans Saints at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401872923/saints-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872923/saints-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401872938@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:New Orleans Saints at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:New Orleans Saints at Baltimore Ravens\nBroadcast:CBS\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872938/saints-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872938/saints-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401872961@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T202500Z
+DTEND:20260927T232500Z
+SUMMARY:Las Vegas Raiders at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Las Vegas Raiders at New Orleans Saints\nBroadcast:CBS\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401872961/raiders-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872961/raiders-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401872979@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261006T001500Z
+DTEND:20261006T031500Z
+SUMMARY:Atlanta Falcons at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Atlanta Falcons at New Orleans Saints\nBroadcast:ESPN\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401872987@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Minnesota Vikings at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Minnesota Vikings at New Orleans Saints\nBroadcast:FOX\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401872987/vikings-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872987/vikings-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873000@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:New Orleans Saints at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:New Orleans Saints at New York Giants\nBroadcast:FOX\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873000/saints-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873000/saints-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873011@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T133000Z
+DTEND:20261025T163000Z
+SUMMARY:Pittsburgh Steelers at New Orleans Saints
+LOCATION:Stade de France\, Saint-Denis\, 
+DESCRIPTION:Pittsburgh Steelers at New Orleans Saints\nBroadcast:NFL Net\nVenue:Stade de France\nhttps://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873011/steelers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873039@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Cleveland Browns at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Cleveland Browns at New Orleans Saints\nBroadcast:CBS\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873039/browns-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873039/browns-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873055@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Carolina Panthers at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Carolina Panthers at New Orleans Saints\nBroadcast:FOX\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873071@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:New Orleans Saints at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:New Orleans Saints at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873071/saints-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873071/saints-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873087@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:New Orleans Saints at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:New Orleans Saints at Cincinnati Bengals\nBroadcast:CBS\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873099@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Green Bay Packers at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Green Bay Packers at New Orleans Saints\nBroadcast:FOX\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873099/packers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873115@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:New Orleans Saints at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:New Orleans Saints at Carolina Panthers\nBroadcast:CBS\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873134@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:New Orleans Saints at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:New Orleans Saints at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873148@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T180000Z
+DTEND:20261227T210000Z
+SUMMARY:Arizona Cardinals at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Arizona Cardinals at New Orleans Saints\nBroadcast:FOX\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873148/cardinals-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873164@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:New Orleans Saints at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:New Orleans Saints at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873186@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Tampa Bay Buccaneers at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Tampa Bay Buccaneers at New Orleans Saints\nBroadcast:\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873186/buccaneers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873186/buccaneers-saints
+END:VEVENT
+END:VCALENDAR

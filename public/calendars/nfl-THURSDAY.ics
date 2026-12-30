@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873272@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260813T230000Z
+DTEND:20260814T020000Z
+SUMMARY:Detroit Lions at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Detroit Lions at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873275@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260813T230000Z
+DTEND:20260814T020000Z
+SUMMARY:Green Bay Packers at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Green Bay Packers at Pittsburgh Steelers\nBroadcast:\nVenue:Acrisure Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873273@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260813T233000Z
+DTEND:20260814T023000Z
+SUMMARY:Indianapolis Colts at New England Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Indianapolis Colts at New England Patriots\nBroadcast:\nVenue:Gillette Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873298@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260827T230000Z
+DTEND:20260828T020000Z
+SUMMARY:Pittsburgh Steelers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Pittsburgh Steelers at Buffalo Bills\nBroadcast:\nVenue:Highmark Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872656@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260910T002000Z
+DTEND:20260910T032000Z
+SUMMARY:New England Patriots at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:New England Patriots at Seattle Seahawks\nBroadcast:NBC\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401872656/patriots-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872656/patriots-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401873079@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T010000Z
+DTEND:20261126T040000Z
+SUMMARY:Green Bay Packers at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Green Bay Packers at Los Angeles Rams\nBroadcast:Netflix\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873079/packers-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873079/packers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873081@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T180000Z
+DTEND:20261126T210000Z
+SUMMARY:Chicago Bears at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Chicago Bears at Detroit Lions\nBroadcast:CBS\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873081/bears-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873080@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T213000Z
+DTEND:20261127T003000Z
+SUMMARY:Philadelphia Eagles at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Philadelphia Eagles at Dallas Cowboys\nBroadcast:FOX\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873080/eagles-cowboys
+END:VEVENT
+END:VCALENDAR

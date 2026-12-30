@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401874393@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T170000Z
+DTEND:20260815T200000Z
+SUMMARY:Cleveland Browns at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Cleveland Browns at Chicago Bears\nBroadcast:\nVenue:Soldier Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873294@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T170000Z
+DTEND:20260822T200000Z
+SUMMARY:Buffalo Bills at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Buffalo Bills at Cleveland Browns\nBroadcast:\nVenue:Huntington Bank Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873299@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T000000Z
+DTEND:20260828T030000Z
+SUMMARY:New England Patriots at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:New England Patriots at Cleveland Browns\nBroadcast:\nVenue:Huntington Bank Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872922@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Cleveland Browns at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Cleveland Browns at Jacksonville Jaguars\nBroadcast:CBS\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872922/browns-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872922/browns-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401872935@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Cleveland Browns at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Cleveland Browns at Tampa Bay Buccaneers\nBroadcast:CBS\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872935/browns-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872935/browns-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872949@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Carolina Panthers at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Carolina Panthers at Cleveland Browns\nBroadcast:FOX\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401872949/panthers-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872949/panthers-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401872964@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261002T001500Z
+DTEND:20261002T031500Z
+SUMMARY:Pittsburgh Steelers at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Pittsburgh Steelers at Cleveland Browns\nBroadcast:Prime Video\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401872964/steelers-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872964/steelers-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401872983@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Cleveland Browns at New York Jets
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Cleveland Browns at New York Jets\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872983/browns-jets
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872983/browns-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:401872997@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Baltimore Ravens at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Baltimore Ravens at Cleveland Browns\nBroadcast:FOX\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401872997/ravens-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872997/ravens-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873013@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Cleveland Browns at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Cleveland Browns at Tennessee Titans\nBroadcast:CBS\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873013/browns-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873013/browns-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873027@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Cleveland Browns at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Cleveland Browns at Pittsburgh Steelers\nBroadcast:CBS\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873027/browns-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873027/browns-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873039@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Cleveland Browns at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Cleveland Browns at New Orleans Saints\nBroadcast:CBS\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873039/browns-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873039/browns-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873056@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Houston Texans at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Houston Texans at Cleveland Browns\nBroadcast:FOX\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873056/texans-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873056/texans-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873086@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:Las Vegas Raiders at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Las Vegas Raiders at Cleveland Browns\nBroadcast:FOX\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873097@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Cincinnati Bengals at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Cincinnati Bengals at Cleveland Browns\nBroadcast:CBS\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873110@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Atlanta Falcons at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Atlanta Falcons at Cleveland Browns\nBroadcast:CBS\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873130@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Cleveland Browns at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Cleveland Browns at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873130/browns-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873149@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T180000Z
+DTEND:20261227T210000Z
+SUMMARY:Cleveland Browns at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Cleveland Browns at Baltimore Ravens\nBroadcast:CBS\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873149/browns-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401873162@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Indianapolis Colts at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Indianapolis Colts at Cleveland Browns\nBroadcast:FOX\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873162/colts-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873162/colts-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873174@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Cleveland Browns at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Cleveland Browns at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873174/browns-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873174/browns-bengals
+END:VEVENT
+END:VCALENDAR

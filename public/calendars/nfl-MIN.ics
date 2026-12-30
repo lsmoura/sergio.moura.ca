@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873280@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T170000Z
+DTEND:20260815T200000Z
+SUMMARY:Minnesota Vikings at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Minnesota Vikings at New York Giants\nBroadcast:\nVenue:MetLife Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873291@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T170000Z
+DTEND:20260822T200000Z
+SUMMARY:Baltimore Ravens at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Baltimore Ravens at Minnesota Vikings\nBroadcast:\nVenue:U.S. Bank Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873614@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T010000Z
+DTEND:20260829T040000Z
+SUMMARY:Minnesota Vikings at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Minnesota Vikings at Denver Broncos\nBroadcast:\nVenue:Empower Field at Mile High\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872927@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T202500Z
+DTEND:20260913T232500Z
+SUMMARY:Green Bay Packers at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Green Bay Packers at Minnesota Vikings\nBroadcast:CBS\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872927/packers-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872927/packers-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401872937@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Minnesota Vikings at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Minnesota Vikings at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401872937/vikings-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872937/vikings-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401872959@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T200500Z
+DTEND:20260927T230500Z
+SUMMARY:Minnesota Vikings at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Minnesota Vikings at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872959/vikings-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872959/vikings-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872974@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T200500Z
+DTEND:20261004T230500Z
+SUMMARY:Miami Dolphins at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Miami Dolphins at Minnesota Vikings\nBroadcast:FOX\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872974/dolphins-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872974/dolphins-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401872987@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:Minnesota Vikings at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Minnesota Vikings at New Orleans Saints\nBroadcast:FOX\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401872987/vikings-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872987/vikings-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873014@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Indianapolis Colts at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Indianapolis Colts at Minnesota Vikings\nBroadcast:CBS\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873014/colts-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873014/colts-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873030@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Minnesota Vikings at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Minnesota Vikings at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873030/vikings-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873030/vikings-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873051@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261110T011500Z
+DTEND:20261110T041500Z
+SUMMARY:Buffalo Bills at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Buffalo Bills at Minnesota Vikings\nBroadcast:ESPN/ABC\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873051/bills-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873051/bills-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873060@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Minnesota Vikings at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Minnesota Vikings at Green Bay Packers\nBroadcast:FOX\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873060/vikings-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873060/vikings-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873077@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261123T012000Z
+DTEND:20261123T042000Z
+SUMMARY:Minnesota Vikings at San Francisco 49ers
+LOCATION:Estadio Banorte\, Mexico City\, 
+DESCRIPTION:Minnesota Vikings at San Francisco 49ers\nBroadcast:NBC\nVenue:Estadio Banorte\nhttps://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873084@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:Atlanta Falcons at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Atlanta Falcons at Minnesota Vikings\nBroadcast:FOX\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873106@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T212500Z
+DTEND:20261207T002500Z
+SUMMARY:Carolina Panthers at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Carolina Panthers at Minnesota Vikings\nBroadcast:CBS\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873109@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261211T011500Z
+DTEND:20261211T041500Z
+SUMMARY:Minnesota Vikings at New England Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Minnesota Vikings at New England Patriots\nBroadcast:Prime Video\nVenue:Gillette Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:401873138@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261221T012000Z
+DTEND:20261221T042000Z
+SUMMARY:Detroit Lions at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Detroit Lions at Minnesota Vikings\nBroadcast:NBC\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873147@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T050000Z
+DTEND:20261227T080000Z
+SUMMARY:Washington Commanders at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Washington Commanders at Minnesota Vikings\nBroadcast:\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873147/commanders-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873163@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Minnesota Vikings at New York Jets
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Minnesota Vikings at New York Jets\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873163/vikings-jets
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873163/vikings-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:401873173@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Chicago Bears at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Chicago Bears at Minnesota Vikings\nBroadcast:\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873173/bears-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873173/bears-vikings
+END:VEVENT
+END:VCALENDAR

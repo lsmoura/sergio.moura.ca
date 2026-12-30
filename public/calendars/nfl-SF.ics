@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401874392@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260814T010000Z
+DTEND:20260814T040000Z
+SUMMARY:Tennessee Titans at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Tennessee Titans at San Francisco 49ers\nBroadcast:\nVenue:Levi's Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873285@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260821T020000Z
+DTEND:20260821T050000Z
+SUMMARY:San Francisco 49ers at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:San Francisco 49ers at Los Angeles Chargers\nBroadcast:\nVenue:SoFi Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873641@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T000000Z
+DTEND:20260828T030000Z
+SUMMARY:San Francisco 49ers at Las Vegas Raiders
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:San Francisco 49ers at Las Vegas Raiders\nBroadcast:\nVenue:Allegiant Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872657@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260911T003500Z
+DTEND:20260911T033500Z
+SUMMARY:San Francisco 49ers at Los Angeles Rams
+LOCATION:Melbourne Cricket Ground\, Melbourne\, VIC
+DESCRIPTION:San Francisco 49ers at Los Angeles Rams\nBroadcast:Netflix\nVenue:Melbourne Cricket Ground\nhttps://www.espn.com/nfl/game/_/gameId/401872657/49ers-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872657/49ers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401872942@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T202500Z
+DTEND:20260920T232500Z
+SUMMARY:Miami Dolphins at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Miami Dolphins at San Francisco 49ers\nBroadcast:FOX\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872942/dolphins-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872942/dolphins-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872958@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T200500Z
+DTEND:20260927T230500Z
+SUMMARY:Arizona Cardinals at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Arizona Cardinals at San Francisco 49ers\nBroadcast:FOX\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872958/cardinals-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872958/cardinals-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872975@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T202500Z
+DTEND:20261004T232500Z
+SUMMARY:Denver Broncos at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Denver Broncos at San Francisco 49ers\nBroadcast:CBS\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872975/broncos-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872975/broncos-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872992@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T202500Z
+DTEND:20261011T232500Z
+SUMMARY:San Francisco 49ers at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:San Francisco 49ers at Seattle Seahawks\nBroadcast:FOX\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401872992/49ers-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872992/49ers-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401873008@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261020T001500Z
+DTEND:20261020T031500Z
+SUMMARY:Washington Commanders at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Washington Commanders at San Francisco 49ers\nBroadcast:ESPN/ABC\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873008/commanders-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873008/commanders-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873017@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:San Francisco 49ers at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:San Francisco 49ers at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873017/49ers-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873017/49ers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873047@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T210500Z
+DTEND:20261109T000500Z
+SUMMARY:Las Vegas Raiders at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Las Vegas Raiders at San Francisco 49ers\nBroadcast:CBS\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873047/raiders-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873047/raiders-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873063@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T212500Z
+DTEND:20261116T002500Z
+SUMMARY:San Francisco 49ers at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:San Francisco 49ers at Dallas Cowboys\nBroadcast:FOX\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873063/49ers-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873063/49ers-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873077@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261123T012000Z
+DTEND:20261123T042000Z
+SUMMARY:Minnesota Vikings at San Francisco 49ers
+LOCATION:Estadio Banorte\, Mexico City\, 
+DESCRIPTION:Minnesota Vikings at San Francisco 49ers\nBroadcast:NBC\nVenue:Estadio Banorte\nhttps://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873077/vikings-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873091@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T212500Z
+DTEND:20261130T002500Z
+SUMMARY:Seattle Seahawks at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Seattle Seahawks at San Francisco 49ers\nBroadcast:FOX\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873095@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:San Francisco 49ers at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:San Francisco 49ers at New York Giants\nBroadcast:FOX\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873120@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T212500Z
+DTEND:20261214T002500Z
+SUMMARY:Los Angeles Rams at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Los Angeles Rams at San Francisco 49ers\nBroadcast:FOX\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873124@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261218T011500Z
+DTEND:20261218T041500Z
+SUMMARY:San Francisco 49ers at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:San Francisco 49ers at Los Angeles Chargers\nBroadcast:Prime Video\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873153@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T212500Z
+DTEND:20261228T002500Z
+SUMMARY:San Francisco 49ers at Kansas City Chiefs
+LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:San Francisco 49ers at Kansas City Chiefs\nBroadcast:CBS\nVenue:GEHA Field at Arrowhead Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
+END:VEVENT
+BEGIN:VEVENT
+UID:401873170@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270104T012000Z
+DTEND:20270104T042000Z
+SUMMARY:Philadelphia Eagles at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Philadelphia Eagles at San Francisco 49ers\nBroadcast:NBC\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873184@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:San Francisco 49ers at Arizona Cardinals
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:San Francisco 49ers at Arizona Cardinals\nBroadcast:\nVenue:State Farm Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873184/49ers-cardinals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873184/49ers-cardinals
+END:VEVENT
+END:VCALENDAR

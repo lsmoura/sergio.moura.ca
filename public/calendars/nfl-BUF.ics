@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873282@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T170000Z
+DTEND:20260815T200000Z
+SUMMARY:Carolina Panthers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Carolina Panthers at Buffalo Bills\nBroadcast:\nVenue:Highmark Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873294@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T170000Z
+DTEND:20260822T200000Z
+SUMMARY:Buffalo Bills at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Buffalo Bills at Cleveland Browns\nBroadcast:\nVenue:Huntington Bank Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873298@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260827T230000Z
+DTEND:20260828T020000Z
+SUMMARY:Pittsburgh Steelers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Pittsburgh Steelers at Buffalo Bills\nBroadcast:\nVenue:Highmark Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872660@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Buffalo Bills at Houston Texans
+LOCATION:NRG Stadium\, Houston\, TX
+DESCRIPTION:Buffalo Bills at Houston Texans\nBroadcast:CBS\nVenue:NRG Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872660/bills-texans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872660/bills-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:401872932@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260918T001500Z
+DTEND:20260918T031500Z
+SUMMARY:Detroit Lions at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Detroit Lions at Buffalo Bills\nBroadcast:Prime Video\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872932/lions-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872932/lions-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401872953@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Los Angeles Chargers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Los Angeles Chargers at Buffalo Bills\nBroadcast:FOX\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872953/chargers-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872953/chargers-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401872971@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:New England Patriots at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:New England Patriots at Buffalo Bills\nBroadcast:CBS\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872971/patriots-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872971/patriots-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401872994@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261013T001500Z
+DTEND:20261013T031500Z
+SUMMARY:Buffalo Bills at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Buffalo Bills at Los Angeles Rams\nBroadcast:ESPN/ABC\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872994/bills-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872994/bills-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873005@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T202500Z
+DTEND:20261018T232500Z
+SUMMARY:Buffalo Bills at Las Vegas Raiders
+LOCATION:Allegiant Stadium\, Las Vegas\, NV
+DESCRIPTION:Buffalo Bills at Las Vegas Raiders\nBroadcast:CBS\nVenue:Allegiant Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873005/bills-raiders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873005/bills-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873026@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Baltimore Ravens at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Baltimore Ravens at Buffalo Bills\nBroadcast:CBS\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873026/ravens-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873026/ravens-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401873051@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261110T011500Z
+DTEND:20261110T041500Z
+SUMMARY:Buffalo Bills at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Buffalo Bills at Minnesota Vikings\nBroadcast:ESPN/ABC\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873051/bills-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873051/bills-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873054@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Buffalo Bills at New York Jets
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Buffalo Bills at New York Jets\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873054/bills-jets
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873054/bills-jets
+END:VEVENT
+BEGIN:VEVENT
+UID:401873070@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Miami Dolphins at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Miami Dolphins at Buffalo Bills\nBroadcast:FOX\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873070/dolphins-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873070/dolphins-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401873082@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261127T012000Z
+DTEND:20261127T042000Z
+SUMMARY:Kansas City Chiefs at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Kansas City Chiefs at Buffalo Bills\nBroadcast:NBC\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873082/chiefs-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873082/chiefs-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401873105@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T212500Z
+DTEND:20261207T002500Z
+SUMMARY:Buffalo Bills at New England Patriots
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Buffalo Bills at New England Patriots\nBroadcast:CBS\nVenue:Gillette Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots
+END:VEVENT
+BEGIN:VEVENT
+UID:401873122@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261214T012000Z
+DTEND:20261214T042000Z
+SUMMARY:Buffalo Bills at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Buffalo Bills at Green Bay Packers\nBroadcast:NBC\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873122/bills-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873126@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T012000Z
+DTEND:20261220T042000Z
+SUMMARY:Chicago Bears at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Chicago Bears at Buffalo Bills\nBroadcast:CBS\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873126/bears-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401873142@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261225T213000Z
+DTEND:20261226T003000Z
+SUMMARY:Buffalo Bills at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Buffalo Bills at Denver Broncos\nBroadcast:Netflix\nVenue:Empower Field at Mile High\nhttps://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873142/bills-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:401873161@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Buffalo Bills at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Buffalo Bills at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873161/bills-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873181@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:New York Jets at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:New York Jets at Buffalo Bills\nBroadcast:\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873181/jets-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873181/jets-bills
+END:VEVENT
+END:VCALENDAR

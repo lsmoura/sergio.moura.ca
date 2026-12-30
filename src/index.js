@@ -26,17 +26,30 @@ fs.readFile(layout, 'utf-8', (err, data) => {
 const sitemap = {
   urlset: {
     '@xmlns': 'http://www.sitemaps.org/schemas/sitemap/0.9',
+    '@xmlns:xhtml': 'http://www.w3.org/1999/xhtml',
     url: [
       {
         loc: profile.siteRoot,
-        lastmod: '2024-06-21',
-        changefreq: 1,
+        lastmod: '2026-08-20',
+        changefreq: 'weekly',
         priority: 0.5,
       },
       {
         loc: `${profile.siteRoot}/public_key.txt`,
         lastmod: '2018-02-14',
-        changefreq: 1,
+        changefreq: 'monthly',
+        priority: 0.5,
+      },
+      {
+        loc: `${profile.siteRoot}/nfl`,
+        lastmod: '2026-08-20',
+        changefreq: 'weekly',
+        priority: 0.8,
+      },
+      {
+        loc: `${profile.siteRoot}/sitemap.xml`,
+        lastmod: '2026-08-20',
+        changefreq: 'weekly',
         priority: 0.5,
       },
     ],

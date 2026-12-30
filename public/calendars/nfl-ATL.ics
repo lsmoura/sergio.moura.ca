@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873278@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260814T230000Z
+DTEND:20260815T020000Z
+SUMMARY:Denver Broncos at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Denver Broncos at Atlanta Falcons\nBroadcast:\nVenue:Mercedes-Benz Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873295@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T170000Z
+DTEND:20260822T200000Z
+SUMMARY:Atlanta Falcons at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Atlanta Falcons at Indianapolis Colts\nBroadcast:\nVenue:Lucas Oil Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873304@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T230000Z
+DTEND:20260829T020000Z
+SUMMARY:Atlanta Falcons at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Atlanta Falcons at Miami Dolphins\nBroadcast:\nVenue:Hard Rock Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872658@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Atlanta Falcons at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Atlanta Falcons at Pittsburgh Steelers\nBroadcast:FOX\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872658/falcons-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872658/falcons-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872933@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Carolina Panthers at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Carolina Panthers at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872933/panthers-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872933/panthers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401872948@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260925T001500Z
+DTEND:20260925T031500Z
+SUMMARY:Atlanta Falcons at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Atlanta Falcons at Green Bay Packers\nBroadcast:Prime Video\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401872948/falcons-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872948/falcons-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872979@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261006T001500Z
+DTEND:20261006T031500Z
+SUMMARY:Atlanta Falcons at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Atlanta Falcons at New Orleans Saints\nBroadcast:ESPN\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872979/falcons-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401872993@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261012T002000Z
+DTEND:20261012T032000Z
+SUMMARY:Baltimore Ravens at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Baltimore Ravens at Atlanta Falcons\nBroadcast:NBC\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872993/ravens-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872993/ravens-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401872999@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Chicago Bears at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Chicago Bears at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872999/bears-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872999/bears-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873017@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:San Francisco 49ers at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:San Francisco 49ers at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873017/49ers-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873017/49ers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873025@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Atlanta Falcons at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Atlanta Falcons at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873025/falcons-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873025/falcons-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873038@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T143000Z
+DTEND:20261108T173000Z
+SUMMARY:Cincinnati Bengals at Atlanta Falcons
+LOCATION:Santiago BernabÃ©u\, Madrid\, 
+DESCRIPTION:Cincinnati Bengals at Atlanta Falcons\nBroadcast:NFL Net\nVenue:Santiago BernabÃ©u\nhttps://www.espn.com/nfl/game/_/gameId/401873038/bengals-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873038/bengals-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873058@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Kansas City Chiefs at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Kansas City Chiefs at Atlanta Falcons\nBroadcast:CBS\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873058/chiefs-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873058/chiefs-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873084@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:Atlanta Falcons at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Atlanta Falcons at Minnesota Vikings\nBroadcast:FOX\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873098@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Detroit Lions at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Detroit Lions at Atlanta Falcons\nBroadcast:CBS\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873110@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Atlanta Falcons at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Atlanta Falcons at Cleveland Browns\nBroadcast:CBS\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873110/falcons-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401873127@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Atlanta Falcons at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Atlanta Falcons at Washington Commanders\nBroadcast:FOX\nVenue:Northwest Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873146@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T050000Z
+DTEND:20261227T080000Z
+SUMMARY:Tampa Bay Buccaneers at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Tampa Bay Buccaneers at Atlanta Falcons\nBroadcast:\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873164@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:New Orleans Saints at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:New Orleans Saints at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873164/saints-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873172@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Atlanta Falcons at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Atlanta Falcons at Carolina Panthers\nBroadcast:\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873172/falcons-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873172/falcons-panthers
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401874393@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T170000Z
+DTEND:20260815T200000Z
+SUMMARY:Cleveland Browns at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Cleveland Browns at Chicago Bears\nBroadcast:\nVenue:Soldier Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873289@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T230000Z
+DTEND:20260823T020000Z
+SUMMARY:Chicago Bears at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Chicago Bears at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401874394@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T220000Z
+DTEND:20260830T010000Z
+SUMMARY:Chicago Bears at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Chicago Bears at Tennessee Titans\nBroadcast:\nVenue:Nissan Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872661@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Chicago Bears at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Chicago Bears at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872661/bears-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872661/bears-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872937@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Minnesota Vikings at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Minnesota Vikings at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401872937/vikings-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872937/vikings-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401872963@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260929T001500Z
+DTEND:20260929T031500Z
+SUMMARY:Philadelphia Eagles at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Philadelphia Eagles at Chicago Bears\nBroadcast:ESPN/ABC\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872963/eagles-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401872972@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:New York Jets at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:New York Jets at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401872972/jets-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872972/jets-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401872990@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T202500Z
+DTEND:20261011T232500Z
+SUMMARY:Chicago Bears at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Chicago Bears at Green Bay Packers\nBroadcast:FOX\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401872990/bears-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872990/bears-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872999@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Chicago Bears at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Chicago Bears at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872999/bears-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872999/bears-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873010@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261023T001500Z
+DTEND:20261023T031500Z
+SUMMARY:New England Patriots at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:New England Patriots at Chicago Bears\nBroadcast:Prime Video\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873010/patriots-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873010/patriots-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873036@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261103T011500Z
+DTEND:20261103T041500Z
+SUMMARY:Chicago Bears at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Chicago Bears at Seattle Seahawks\nBroadcast:ESPN\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401873036/bears-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873036/bears-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401873050@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261109T012000Z
+DTEND:20261109T042000Z
+SUMMARY:Tampa Bay Buccaneers at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Tampa Bay Buccaneers at Chicago Bears\nBroadcast:NBC\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873050/buccaneers-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873050/buccaneers-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873071@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:New Orleans Saints at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:New Orleans Saints at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873071/saints-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873071/saints-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873081@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T180000Z
+DTEND:20261126T210000Z
+SUMMARY:Chicago Bears at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Chicago Bears at Detroit Lions\nBroadcast:CBS\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873081/bears-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873100@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Jacksonville Jaguars at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Jacksonville Jaguars at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873111@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Chicago Bears at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Chicago Bears at Miami Dolphins\nBroadcast:CBS\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873126@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T012000Z
+DTEND:20261220T042000Z
+SUMMARY:Chicago Bears at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Chicago Bears at Buffalo Bills\nBroadcast:CBS\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873126/bears-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401873141@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261225T180000Z
+DTEND:20261225T210000Z
+SUMMARY:Green Bay Packers at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Green Bay Packers at Chicago Bears\nBroadcast:Netflix\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873141/packers-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873141/packers-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873169@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T212500Z
+DTEND:20270104T002500Z
+SUMMARY:Detroit Lions at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Detroit Lions at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873169/lions-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873169/lions-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873173@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Chicago Bears at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Chicago Bears at Minnesota Vikings\nBroadcast:\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873173/bears-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873173/bears-vikings
+END:VEVENT
+END:VCALENDAR

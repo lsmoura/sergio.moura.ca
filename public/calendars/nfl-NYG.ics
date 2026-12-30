@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873280@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T170000Z
+DTEND:20260815T200000Z
+SUMMARY:Minnesota Vikings at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Minnesota Vikings at New York Giants\nBroadcast:\nVenue:MetLife Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873292@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T200000Z
+DTEND:20260822T230000Z
+SUMMARY:New York Giants at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:New York Giants at Miami Dolphins\nBroadcast:\nVenue:Hard Rock Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873303@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T233000Z
+DTEND:20260829T023000Z
+SUMMARY:New York Giants at New York Jets
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:New York Giants at New York Jets\nBroadcast:\nVenue:MetLife Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872930@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260914T002000Z
+DTEND:20260914T032000Z
+SUMMARY:Dallas Cowboys at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Dallas Cowboys at New York Giants\nBroadcast:NBC\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872930/cowboys-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872930/cowboys-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401872947@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260922T001500Z
+DTEND:20260922T031500Z
+SUMMARY:New York Giants at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New York Giants at Los Angeles Rams\nBroadcast:ESPN/ABC\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872947/giants-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872947/giants-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401872956@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Tennessee Titans at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Tennessee Titans at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872956/titans-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872956/titans-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401872966@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Arizona Cardinals at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Arizona Cardinals at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872966/cardinals-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872966/cardinals-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401872988@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T170000Z
+DTEND:20261011T200000Z
+SUMMARY:New York Giants at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:New York Giants at Washington Commanders\nBroadcast:FOX\nVenue:Northwest Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872988/giants-commanders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872988/giants-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873000@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:New Orleans Saints at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:New Orleans Saints at New York Giants\nBroadcast:FOX\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873000/saints-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873000/saints-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873016@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:New York Giants at Houston Texans
+LOCATION:NRG Stadium\, Houston\, TX
+DESCRIPTION:New York Giants at Houston Texans\nBroadcast:FOX\nVenue:NRG Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873016/giants-texans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873016/giants-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873044@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:New York Giants at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:New York Giants at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401873044/giants-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873044/giants-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873052@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261113T011500Z
+DTEND:20261113T041500Z
+SUMMARY:Washington Commanders at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Washington Commanders at New York Giants\nBroadcast:Prime Video\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873052/commanders-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873052/commanders-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873069@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Jacksonville Jaguars at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Jacksonville Jaguars at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873069/jaguars-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873069/jaguars-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873088@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T180000Z
+DTEND:20261129T210000Z
+SUMMARY:New York Giants at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:New York Giants at Indianapolis Colts\nBroadcast:FOX\nVenue:Lucas Oil Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873088/giants-colts
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873088/giants-colts
+END:VEVENT
+BEGIN:VEVENT
+UID:401873095@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:San Francisco 49ers at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:San Francisco 49ers at New York Giants\nBroadcast:FOX\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873121@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T212500Z
+DTEND:20261214T002500Z
+SUMMARY:New York Giants at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:New York Giants at Seattle Seahawks\nBroadcast:FOX\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401873130@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Cleveland Browns at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Cleveland Browns at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873130/browns-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873155@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261229T011500Z
+DTEND:20261229T041500Z
+SUMMARY:New York Giants at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New York Giants at Detroit Lions\nBroadcast:ESPN\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873155/giants-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873165@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:New York Giants at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:New York Giants at Dallas Cowboys\nBroadcast:FOX\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873165/giants-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873182@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Philadelphia Eagles at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Philadelphia Eagles at New York Giants\nBroadcast:\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873182/eagles-giants
+END:VEVENT
+END:VCALENDAR

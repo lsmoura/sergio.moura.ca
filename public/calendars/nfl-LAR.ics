@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873283@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T200000Z
+DTEND:20260815T230000Z
+SUMMARY:Los Angeles Rams at Kansas City Chiefs
+LOCATION:GEHA Field at Arrowhead Stadium\, Kansas City\, MO
+DESCRIPTION:Los Angeles Rams at Kansas City Chiefs\nBroadcast:\nVenue:GEHA Field at Arrowhead Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873290@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T200000Z
+DTEND:20260822T230000Z
+SUMMARY:New Orleans Saints at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New Orleans Saints at Los Angeles Rams\nBroadcast:\nVenue:SoFi Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873300@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T020000Z
+DTEND:20260828T050000Z
+SUMMARY:Los Angeles Rams at Los Angeles Chargers
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Los Angeles Rams at Los Angeles Chargers\nBroadcast:\nVenue:SoFi Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872657@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260911T003500Z
+DTEND:20260911T033500Z
+SUMMARY:San Francisco 49ers at Los Angeles Rams
+LOCATION:Melbourne Cricket Ground\, Melbourne\, VIC
+DESCRIPTION:San Francisco 49ers at Los Angeles Rams\nBroadcast:Netflix\nVenue:Melbourne Cricket Ground\nhttps://www.espn.com/nfl/game/_/gameId/401872657/49ers-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872657/49ers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401872947@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260922T001500Z
+DTEND:20260922T031500Z
+SUMMARY:New York Giants at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:New York Giants at Los Angeles Rams\nBroadcast:ESPN/ABC\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872947/giants-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872947/giants-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401872962@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260928T002000Z
+DTEND:20260928T032000Z
+SUMMARY:Los Angeles Rams at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Los Angeles Rams at Denver Broncos\nBroadcast:NBC\nVenue:Empower Field at Mile High\nhttps://www.espn.com/nfl/game/_/gameId/401872962/rams-broncos
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872962/rams-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:401872970@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Los Angeles Rams at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Los Angeles Rams at Philadelphia Eagles\nBroadcast:FOX\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401872970/rams-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872970/rams-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401872994@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261013T001500Z
+DTEND:20261013T031500Z
+SUMMARY:Buffalo Bills at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Buffalo Bills at Los Angeles Rams\nBroadcast:ESPN/ABC\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872994/bills-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872994/bills-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873004@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T200500Z
+DTEND:20261018T230500Z
+SUMMARY:Arizona Cardinals at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Arizona Cardinals at Los Angeles Rams\nBroadcast:FOX\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873004/cardinals-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873004/cardinals-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873021@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T202500Z
+DTEND:20261025T232500Z
+SUMMARY:Los Angeles Rams at Las Vegas Raiders
+LOCATION:Allegiant Stadium\, Paradise\, NV
+DESCRIPTION:Los Angeles Rams at Las Vegas Raiders\nBroadcast:FOX\nVenue:Allegiant Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873021/rams-raiders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873021/rams-raiders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873032@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T210500Z
+DTEND:20261102T000500Z
+SUMMARY:Los Angeles Chargers at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Los Angeles Chargers at Los Angeles Rams\nBroadcast:FOX\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873032/chargers-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873032/chargers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873043@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Los Angeles Rams at Washington Commanders
+LOCATION:Northwest Stadium\, Landover\, MD
+DESCRIPTION:Los Angeles Rams at Washington Commanders\nBroadcast:FOX\nVenue:Northwest Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873043/rams-commanders
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873043/rams-commanders
+END:VEVENT
+BEGIN:VEVENT
+UID:401873061@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T210500Z
+DTEND:20261116T000500Z
+SUMMARY:Los Angeles Rams at Arizona Cardinals
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Los Angeles Rams at Arizona Cardinals\nBroadcast:CBS\nVenue:State Farm Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873061/rams-cardinals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873061/rams-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873079@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T010000Z
+DTEND:20261126T040000Z
+SUMMARY:Green Bay Packers at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Green Bay Packers at Los Angeles Rams\nBroadcast:Netflix\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873079/packers-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873079/packers-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873096@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261204T011500Z
+DTEND:20261204T041500Z
+SUMMARY:Kansas City Chiefs at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Kansas City Chiefs at Los Angeles Rams\nBroadcast:Prime Video\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873120@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T212500Z
+DTEND:20261214T002500Z
+SUMMARY:Los Angeles Rams at San Francisco 49ers
+LOCATION:Levi's Stadium\, Santa Clara\, CA
+DESCRIPTION:Los Angeles Rams at San Francisco 49ers\nBroadcast:FOX\nVenue:Levi's Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873136@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T212500Z
+DTEND:20261221T002500Z
+SUMMARY:Dallas Cowboys at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Dallas Cowboys at Los Angeles Rams\nBroadcast:CBS\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams
+END:VEVENT
+BEGIN:VEVENT
+UID:401873143@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261226T011500Z
+DTEND:20261226T041500Z
+SUMMARY:Los Angeles Rams at Seattle Seahawks
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Los Angeles Rams at Seattle Seahawks\nBroadcast:FOX\nVenue:Lumen Field\nhttps://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873143/rams-seahawks
+END:VEVENT
+BEGIN:VEVENT
+UID:401873159@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T050000Z
+DTEND:20270103T080000Z
+SUMMARY:Los Angeles Rams at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Los Angeles Rams at Tampa Bay Buccaneers\nBroadcast:\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873185@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Seattle Seahawks at Los Angeles Rams
+LOCATION:SoFi Stadium\, Inglewood\, CA
+DESCRIPTION:Seattle Seahawks at Los Angeles Rams\nBroadcast:\nVenue:SoFi Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873185/seahawks-rams
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873185/seahawks-rams
+END:VEVENT
+END:VCALENDAR

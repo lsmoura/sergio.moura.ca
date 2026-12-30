@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873276@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260814T230000Z
+DTEND:20260815T020000Z
+SUMMARY:Tampa Bay Buccaneers at New York Jets
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Tampa Bay Buccaneers at New York Jets\nBroadcast:\nVenue:MetLife Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873296@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T233000Z
+DTEND:20260823T023000Z
+SUMMARY:Kansas City Chiefs at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Kansas City Chiefs at Tampa Bay Buccaneers\nBroadcast:\nVenue:Raymond James Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873306@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T233000Z
+DTEND:20260829T023000Z
+SUMMARY:Tampa Bay Buccaneers at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Tampa Bay Buccaneers at Jacksonville Jaguars\nBroadcast:\nVenue:EverBank Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872925@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Tampa Bay Buccaneers at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Tampa Bay Buccaneers at Cincinnati Bengals\nBroadcast:FOX\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872925/buccaneers-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872925/buccaneers-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401872935@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Cleveland Browns at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Cleveland Browns at Tampa Bay Buccaneers\nBroadcast:CBS\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872935/browns-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872935/browns-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872959@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T200500Z
+DTEND:20260927T230500Z
+SUMMARY:Minnesota Vikings at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Minnesota Vikings at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872959/vikings-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872959/vikings-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872968@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Green Bay Packers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Green Bay Packers at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872968/packers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872968/packers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872980@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261009T001500Z
+DTEND:20261009T031500Z
+SUMMARY:Tampa Bay Buccaneers at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Tampa Bay Buccaneers at Dallas Cowboys\nBroadcast:Prime Video\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872980/buccaneers-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872980/buccaneers-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873002@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Pittsburgh Steelers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Pittsburgh Steelers at Tampa Bay Buccaneers\nBroadcast:CBS\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873002/steelers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873002/steelers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873018@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Tampa Bay Buccaneers at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Tampa Bay Buccaneers at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873018/buccaneers-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873018/buccaneers-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873025@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Atlanta Falcons at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Atlanta Falcons at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873025/falcons-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873025/falcons-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873050@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261109T012000Z
+DTEND:20261109T042000Z
+SUMMARY:Tampa Bay Buccaneers at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Tampa Bay Buccaneers at Chicago Bears\nBroadcast:NBC\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873050/buccaneers-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873050/buccaneers-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873072@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Tampa Bay Buccaneers at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Tampa Bay Buccaneers at Detroit Lions\nBroadcast:CBS\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873072/buccaneers-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873072/buccaneers-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873094@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261201T011500Z
+DTEND:20261201T041500Z
+SUMMARY:Carolina Panthers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Carolina Panthers at Tampa Bay Buccaneers\nBroadcast:ESPN\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873101@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Los Angeles Chargers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Los Angeles Chargers at Tampa Bay Buccaneers\nBroadcast:CBS\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873116@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Tampa Bay Buccaneers at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Tampa Bay Buccaneers at Baltimore Ravens\nBroadcast:FOX\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401873134@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:New Orleans Saints at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:New Orleans Saints at Tampa Bay Buccaneers\nBroadcast:FOX\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873146@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T050000Z
+DTEND:20261227T080000Z
+SUMMARY:Tampa Bay Buccaneers at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Tampa Bay Buccaneers at Atlanta Falcons\nBroadcast:\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873146/buccaneers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873159@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T050000Z
+DTEND:20270103T080000Z
+SUMMARY:Los Angeles Rams at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Los Angeles Rams at Tampa Bay Buccaneers\nBroadcast:\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873159/rams-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873186@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Tampa Bay Buccaneers at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Tampa Bay Buccaneers at New Orleans Saints\nBroadcast:\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873186/buccaneers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873186/buccaneers-saints
+END:VEVENT
+END:VCALENDAR

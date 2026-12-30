@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873272@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260813T230000Z
+DTEND:20260814T020000Z
+SUMMARY:Detroit Lions at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Detroit Lions at Cincinnati Bengals\nBroadcast:\nVenue:Paycor Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873601@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260822T160000Z
+DTEND:20260822T190000Z
+SUMMARY:Washington Commanders at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Washington Commanders at Detroit Lions\nBroadcast:\nVenue:Ford Field\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873308@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260829T170000Z
+DTEND:20260829T200000Z
+SUMMARY:Detroit Lions at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Detroit Lions at Indianapolis Colts\nBroadcast:\nVenue:Lucas Oil Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872923@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:New Orleans Saints at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New Orleans Saints at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401872923/saints-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872923/saints-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401872932@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260918T001500Z
+DTEND:20260918T031500Z
+SUMMARY:Detroit Lions at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Detroit Lions at Buffalo Bills\nBroadcast:Prime Video\nVenue:Highmark Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872932/lions-bills
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872932/lions-bills
+END:VEVENT
+BEGIN:VEVENT
+UID:401872954@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:New York Jets at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New York Jets at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401872954/jets-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872954/jets-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401872978@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261005T002000Z
+DTEND:20261005T032000Z
+SUMMARY:Detroit Lions at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Detroit Lions at Carolina Panthers\nBroadcast:NBC\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872991@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T202500Z
+DTEND:20261011T232500Z
+SUMMARY:Detroit Lions at Arizona Cardinals
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Detroit Lions at Arizona Cardinals\nBroadcast:FOX\nVenue:State Farm Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872991/lions-cardinals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872991/lions-cardinals
+END:VEVENT
+BEGIN:VEVENT
+UID:401873020@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T202500Z
+DTEND:20261025T232500Z
+SUMMARY:Green Bay Packers at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Green Bay Packers at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873020/packers-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873020/packers-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873030@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Minnesota Vikings at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Minnesota Vikings at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873030/vikings-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873030/vikings-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873042@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Detroit Lions at Miami Dolphins
+LOCATION:Hard Rock Stadium\, Miami Gardens\, FL
+DESCRIPTION:Detroit Lions at Miami Dolphins\nBroadcast:FOX\nVenue:Hard Rock Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873042/lions-dolphins
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873042/lions-dolphins
+END:VEVENT
+BEGIN:VEVENT
+UID:401873053@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T143000Z
+DTEND:20261115T173000Z
+SUMMARY:New England Patriots at Detroit Lions
+LOCATION:FC Bayern Munich Stadium\, Munich\, 
+DESCRIPTION:New England Patriots at Detroit Lions\nBroadcast:FOX\nVenue:FC Bayern Munich Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873053/patriots-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873053/patriots-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873072@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Tampa Bay Buccaneers at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Tampa Bay Buccaneers at Detroit Lions\nBroadcast:CBS\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873072/buccaneers-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873072/buccaneers-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873081@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261126T180000Z
+DTEND:20261126T210000Z
+SUMMARY:Chicago Bears at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Chicago Bears at Detroit Lions\nBroadcast:CBS\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873081/bears-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873098@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Detroit Lions at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Detroit Lions at Atlanta Falcons\nBroadcast:CBS\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401873117@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:Tennessee Titans at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Tennessee Titans at Detroit Lions\nBroadcast:FOX\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873117/titans-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873117/titans-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873138@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261221T012000Z
+DTEND:20261221T042000Z
+SUMMARY:Detroit Lions at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Detroit Lions at Minnesota Vikings\nBroadcast:NBC\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873155@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261229T011500Z
+DTEND:20261229T041500Z
+SUMMARY:New York Giants at Detroit Lions
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:New York Giants at Detroit Lions\nBroadcast:ESPN\nVenue:Ford Field\nhttps://www.espn.com/nfl/game/_/gameId/401873155/giants-lions
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions
+END:VEVENT
+BEGIN:VEVENT
+UID:401873169@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T212500Z
+DTEND:20270104T002500Z
+SUMMARY:Detroit Lions at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Detroit Lions at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873169/lions-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873169/lions-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873176@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Detroit Lions at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Detroit Lions at Green Bay Packers\nBroadcast:\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873176/lions-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873176/lions-packers
+END:VEVENT
+END:VCALENDAR

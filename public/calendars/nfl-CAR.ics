@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873271@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260807T000000Z
+DTEND:20260807T030000Z
+SUMMARY:Carolina Panthers at Arizona Cardinals
+LOCATION:Tom Benson Hall of Fame Stadium\, Canton\, OH
+DESCRIPTION:Carolina Panthers at Arizona Cardinals\nBroadcast:\nVenue:Tom Benson Hall of Fame Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873282@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T170000Z
+DTEND:20260815T200000Z
+SUMMARY:Carolina Panthers at Buffalo Bills
+LOCATION:Highmark Stadium\, Orchard Park\, NY
+DESCRIPTION:Carolina Panthers at Buffalo Bills\nBroadcast:\nVenue:Highmark Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873287@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260821T233000Z
+DTEND:20260822T023000Z
+SUMMARY:Carolina Panthers at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Carolina Panthers at Jacksonville Jaguars\nBroadcast:\nVenue:EverBank Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873307@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T230000Z
+DTEND:20260829T020000Z
+SUMMARY:Houston Texans at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Houston Texans at Carolina Panthers\nBroadcast:\nVenue:Bank of America Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872661@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Chicago Bears at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Chicago Bears at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872661/bears-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872661/bears-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872933@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T170000Z
+DTEND:20260920T200000Z
+SUMMARY:Carolina Panthers at Atlanta Falcons
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Carolina Panthers at Atlanta Falcons\nBroadcast:FOX\nVenue:Mercedes-Benz Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872933/panthers-falcons
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872933/panthers-falcons
+END:VEVENT
+BEGIN:VEVENT
+UID:401872949@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:Carolina Panthers at Cleveland Browns
+LOCATION:Huntington Bank Field\, Cleveland\, OH
+DESCRIPTION:Carolina Panthers at Cleveland Browns\nBroadcast:FOX\nVenue:Huntington Bank Field\nhttps://www.espn.com/nfl/game/_/gameId/401872949/panthers-browns
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872949/panthers-browns
+END:VEVENT
+BEGIN:VEVENT
+UID:401872978@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261005T002000Z
+DTEND:20261005T032000Z
+SUMMARY:Detroit Lions at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Detroit Lions at Carolina Panthers\nBroadcast:NBC\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872978/lions-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401872998@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T170000Z
+DTEND:20261018T200000Z
+SUMMARY:Carolina Panthers at Philadelphia Eagles
+LOCATION:Lincoln Financial Field\, Philadelphia\, PA
+DESCRIPTION:Carolina Panthers at Philadelphia Eagles\nBroadcast:CBS\nVenue:Lincoln Financial Field\nhttps://www.espn.com/nfl/game/_/gameId/401872998/panthers-eagles
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872998/panthers-eagles
+END:VEVENT
+BEGIN:VEVENT
+UID:401873018@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261025T170000Z
+DTEND:20261025T200000Z
+SUMMARY:Tampa Bay Buccaneers at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Tampa Bay Buccaneers at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873018/buccaneers-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873018/buccaneers-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873023@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261030T001500Z
+DTEND:20261030T031500Z
+SUMMARY:Carolina Panthers at Green Bay Packers
+LOCATION:Lambeau Field\, Green Bay\, WI
+DESCRIPTION:Carolina Panthers at Green Bay Packers\nBroadcast:Prime Video\nVenue:Lambeau Field\nhttps://www.espn.com/nfl/game/_/gameId/401873023/panthers-packers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873023/panthers-packers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873041@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261108T180000Z
+DTEND:20261108T210000Z
+SUMMARY:Denver Broncos at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Denver Broncos at Carolina Panthers\nBroadcast:CBS\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873041/broncos-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873041/broncos-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873055@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Carolina Panthers at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Carolina Panthers at New Orleans Saints\nBroadcast:FOX\nVenue:Caesars Superdome\nhttps://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints
+END:VEVENT
+BEGIN:VEVENT
+UID:401873068@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Baltimore Ravens at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Baltimore Ravens at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873068/ravens-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873068/ravens-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873094@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261201T011500Z
+DTEND:20261201T041500Z
+SUMMARY:Carolina Panthers at Tampa Bay Buccaneers
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Carolina Panthers at Tampa Bay Buccaneers\nBroadcast:ESPN\nVenue:Raymond James Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873106@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T212500Z
+DTEND:20261207T002500Z
+SUMMARY:Carolina Panthers at Minnesota Vikings
+LOCATION:U.S. Bank Stadium\, Minneapolis\, MN
+DESCRIPTION:Carolina Panthers at Minnesota Vikings\nBroadcast:CBS\nVenue:U.S. Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings
+END:VEVENT
+BEGIN:VEVENT
+UID:401873115@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261213T180000Z
+DTEND:20261213T210000Z
+SUMMARY:New Orleans Saints at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:New Orleans Saints at Carolina Panthers\nBroadcast:CBS\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873115/saints-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873129@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Cincinnati Bengals at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Cincinnati Bengals at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873144@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261227T050000Z
+DTEND:20261227T080000Z
+SUMMARY:Carolina Panthers at Pittsburgh Steelers
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Carolina Panthers at Pittsburgh Steelers\nBroadcast:\nVenue:Acrisure Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873144/panthers-steelers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873167@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T180000Z
+DTEND:20270103T210000Z
+SUMMARY:Seattle Seahawks at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Seattle Seahawks at Carolina Panthers\nBroadcast:FOX\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873167/seahawks-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873167/seahawks-panthers
+END:VEVENT
+BEGIN:VEVENT
+UID:401873172@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Atlanta Falcons at Carolina Panthers
+LOCATION:Bank of America Stadium\, Charlotte\, NC
+DESCRIPTION:Atlanta Falcons at Carolina Panthers\nBroadcast:\nVenue:Bank of America Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873172/falcons-panthers
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873172/falcons-panthers
+END:VEVENT
+END:VCALENDAR

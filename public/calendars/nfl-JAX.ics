@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Example//NFL Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:401873281@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260815T200000Z
+DTEND:20260815T230000Z
+SUMMARY:Jacksonville Jaguars at New Orleans Saints
+LOCATION:Caesars Superdome\, New Orleans\, LA
+DESCRIPTION:Jacksonville Jaguars at New Orleans Saints\nBroadcast:\nVenue:Caesars Superdome\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873287@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260821T233000Z
+DTEND:20260822T023000Z
+SUMMARY:Carolina Panthers at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Carolina Panthers at Jacksonville Jaguars\nBroadcast:\nVenue:EverBank Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401873306@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260828T233000Z
+DTEND:20260829T023000Z
+SUMMARY:Tampa Bay Buccaneers at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Tampa Bay Buccaneers at Jacksonville Jaguars\nBroadcast:\nVenue:EverBank Stadium\n
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:401872922@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260913T170000Z
+DTEND:20260913T200000Z
+SUMMARY:Cleveland Browns at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Cleveland Browns at Jacksonville Jaguars\nBroadcast:CBS\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872922/browns-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872922/browns-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401872940@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260920T200500Z
+DTEND:20260920T230500Z
+SUMMARY:Jacksonville Jaguars at Denver Broncos
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Jacksonville Jaguars at Denver Broncos\nBroadcast:CBS\nVenue:Empower Field at Mile High\nhttps://www.espn.com/nfl/game/_/gameId/401872940/jaguars-broncos
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872940/jaguars-broncos
+END:VEVENT
+BEGIN:VEVENT
+UID:401872957@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20260927T170000Z
+DTEND:20260927T200000Z
+SUMMARY:New England Patriots at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:New England Patriots at Jacksonville Jaguars\nBroadcast:CBS\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872957/patriots-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872957/patriots-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401872969@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261004T170000Z
+DTEND:20261004T200000Z
+SUMMARY:Jacksonville Jaguars at Cincinnati Bengals
+LOCATION:Paycor Stadium\, Cincinnati\, OH
+DESCRIPTION:Jacksonville Jaguars at Cincinnati Bengals\nBroadcast:CBS\nVenue:Paycor Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872969/jaguars-bengals
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872969/jaguars-bengals
+END:VEVENT
+BEGIN:VEVENT
+UID:401872981@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261011T133000Z
+DTEND:20261011T163000Z
+SUMMARY:Philadelphia Eagles at Jacksonville Jaguars
+LOCATION:Tottenham Hotspur Stadium\, London\, 
+DESCRIPTION:Philadelphia Eagles at Jacksonville Jaguars\nBroadcast:NFL Net\nVenue:Tottenham Hotspur Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872981/eagles-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401872996@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261018T133000Z
+DTEND:20261018T163000Z
+SUMMARY:Houston Texans at Jacksonville Jaguars
+LOCATION:Wembley Stadium\, London\, 
+DESCRIPTION:Houston Texans at Jacksonville Jaguars\nBroadcast:NFL Net\nVenue:Wembley Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401872996/texans-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401872996/texans-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873028@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261101T180000Z
+DTEND:20261101T210000Z
+SUMMARY:Indianapolis Colts at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Indianapolis Colts at Jacksonville Jaguars\nBroadcast:CBS\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873028/colts-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873028/colts-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873037@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261106T011500Z
+DTEND:20261106T041500Z
+SUMMARY:Jacksonville Jaguars at Baltimore Ravens
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Jacksonville Jaguars at Baltimore Ravens\nBroadcast:Prime Video\nVenue:M&T Bank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873037/jaguars-ravens
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873037/jaguars-ravens
+END:VEVENT
+BEGIN:VEVENT
+UID:401873057@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261115T180000Z
+DTEND:20261115T210000Z
+SUMMARY:Jacksonville Jaguars at Tennessee Titans
+LOCATION:Nissan Stadium\, Nashville\, TN
+DESCRIPTION:Jacksonville Jaguars at Tennessee Titans\nBroadcast:FOX\nVenue:Nissan Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873057/jaguars-titans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873057/jaguars-titans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873069@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+SUMMARY:Jacksonville Jaguars at New York Giants
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Jacksonville Jaguars at New York Giants\nBroadcast:CBS\nVenue:MetLife Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873069/jaguars-giants
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873069/jaguars-giants
+END:VEVENT
+BEGIN:VEVENT
+UID:401873090@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261129T210500Z
+DTEND:20261130T000500Z
+SUMMARY:Tennessee Titans at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Tennessee Titans at Jacksonville Jaguars\nBroadcast:CBS\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873090/titans-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873090/titans-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873100@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+SUMMARY:Jacksonville Jaguars at Chicago Bears
+LOCATION:Soldier Field\, Chicago\, IL
+DESCRIPTION:Jacksonville Jaguars at Chicago Bears\nBroadcast:FOX\nVenue:Soldier Field\nhttps://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears
+END:VEVENT
+BEGIN:VEVENT
+UID:401873123@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261215T011500Z
+DTEND:20261215T041500Z
+SUMMARY:Pittsburgh Steelers at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Pittsburgh Steelers at Jacksonville Jaguars\nBroadcast:ESPN\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873123/steelers-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873132@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261220T180000Z
+DTEND:20261220T210000Z
+SUMMARY:Jacksonville Jaguars at Houston Texans
+LOCATION:NRG Stadium\, Houston\, TX
+DESCRIPTION:Jacksonville Jaguars at Houston Texans\nBroadcast:CBS\nVenue:NRG Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans
+END:VEVENT
+BEGIN:VEVENT
+UID:401873154@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20261228T012000Z
+DTEND:20261228T042000Z
+SUMMARY:Jacksonville Jaguars at Dallas Cowboys
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nBroadcast:NBC\nVenue:AT&T Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873154/jaguars-cowboys
+END:VEVENT
+BEGIN:VEVENT
+UID:401873160@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270103T050000Z
+DTEND:20270103T080000Z
+SUMMARY:Washington Commanders at Jacksonville Jaguars
+LOCATION:EverBank Stadium\, Jacksonville\, FL
+DESCRIPTION:Washington Commanders at Jacksonville Jaguars\nBroadcast:\nVenue:EverBank Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873160/commanders-jaguars
+END:VEVENT
+BEGIN:VEVENT
+UID:401873177@nfl
+DTSTAMP:20260807T183801Z
+DTSTART:20270110T050000Z
+DTEND:20270110T080000Z
+SUMMARY:Jacksonville Jaguars at Indianapolis Colts
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Jacksonville Jaguars at Indianapolis Colts\nBroadcast:\nVenue:Lucas Oil Stadium\nhttps://www.espn.com/nfl/game/_/gameId/401873177/jaguars-colts
+STATUS:CONFIRMED
+URL:https://www.espn.com/nfl/game/_/gameId/401873177/jaguars-colts
+END:VEVENT
+END:VCALENDAR
