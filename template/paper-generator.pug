@@ -1,0 +1,56 @@
+extends layout
+
+block head
+  link(rel="stylesheet",href="/projects/paper-generator/generator.css")
+  script(src="/projects/paper-generator/jspdf.umd.min.js",defer)
+  script(src="/projects/paper-generator/generator.js",defer)
+
+block content
+  h1= title
+  p Make lined or dot grid paper and download it as a PDF. It is built in your browser, so nothing is uploaded.
+  noscript
+    p This generator needs JavaScript.
+
+  //- Shown by generator.js once the options are ready.
+  form#paper-form.paper-form(hidden,autocomplete="off")
+    label.wide
+      | Paper type
+      select(name="type")
+        option(value="lined") Lined paper
+        option(value="dot") Dot grid paper
+    label
+      | Paper size
+      select(name="paper")
+        option(value="letter") Letter · 8.5 × 11 in
+        option(value="a4") A4 · 210 × 297 mm
+        option(value="legal") Legal · 8.5 × 14 in
+    label(data-only="lined")
+      | Orientation
+      select(name="orientation")
+        option(value="portrait") Portrait
+        option(value="landscape") Landscape
+    label
+      span#spacing-label Spacing
+      select(name="spacing")
+    label
+      | Margin
+      select(name="margin")
+        option(value="0") None · edge to edge
+        option(value="0.25",selected) 0.25 in
+        option(value="0.5") 0.5 in
+    label
+      span#shade-label Shade
+      select(name="shade")
+        option(value="light") Light
+        option(value="medium") Medium
+        option(value="dark") Dark
+    label.wide(data-only="lined")
+      input(type="checkbox",name="redline",checked)
+      | Add a red margin rule
+    .paper-actions.wide
+      button(type="submit") Download PDF
+      span#paper-status(role="status")
+
+  figure.paper-result
+    svg#paper-preview(role="img")
+    figcaption#paper-caption

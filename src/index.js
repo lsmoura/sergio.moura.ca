@@ -71,6 +71,13 @@ const posts = fs.readdirSync(path.join(content, 'blog'))
   .filter((post) => withDrafts || !post.draft)
   .sort((a, b) => b.isoDate.localeCompare(a.isoDate));
 
+// The font files that public/css/fonts.css refers to.
+['lato-latin-300-normal', 'lato-latin-300-italic', 'lato-latin-400-normal', 'lato-latin-700-normal',
+  'playfair-display-latin-400-normal', 'playfair-display-latin-700-normal'].forEach((name) => {
+  const family = name.slice(0, name.indexOf('-latin-'));
+  write(`webfonts/${name}.woff2`, fs.readFileSync(require.resolve(`@fontsource/${family}/files/${name}.woff2`)));
+});
+
 // Start clean, so renamed posts and drafts don't stay online.
 fs.rmSync(path.join(output, 'blog'), { recursive: true, force: true });
 
@@ -92,6 +99,15 @@ const pages = fs.readdirSync(content).filter((name) => name.endsWith('.markdown'
   return page;
 });
 
+// Projects with their own template and static files in public/projects/<slug>/.
+const paperGenerator = {
+  title: 'Paper generator',
+  description: 'Make printable lined or dot grid paper as a PDF, right in your browser.',
+  pagePath: '/projects/paper-generator/',
+};
+render('paper-generator', 'projects/paper-generator/index.html', paperGenerator);
+// Served from this site so the generator doesn't depend on a CDN.
+write('projects/paper-generator/jspdf.umd.min.js', fs.readFileSync(require.resolve('jspdf/dist/jspdf.umd.min.js')));
 render('404', '404.html', { title: 'Page not found', description: 'Page not found.', pagePath: null });
 
 const feed = builder.create({
@@ -123,6 +139,7 @@ const sitemap = builder.create({
       { loc: url('/blog/') },
       ...posts.map((post) => ({ loc: url(post.path), lastmod: post.isoDate })),
       ...pages.map((page) => ({ loc: url(page.pagePath) })),
+      { loc: url(paperGenerator.pagePath) },
       { loc: url('/nfl') },
       { loc: url('/public_key.txt') },
     ],

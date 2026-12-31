@@ -12,8 +12,11 @@
     "publish": "npm run build && npm run check && surge public/ sergio.moura.ca"
   },
   "dependencies": {
+    "@fontsource/lato": "^6.0.2",
+    "@fontsource/playfair-display": "^6.0.2",
     "gray-matter": "^4.0.3",
     "highlight.js": "^11.13.0",
+    "jspdf": "^4.2.1",
     "marked": "^18.4.5",
     "pug": "^3.0.2",
     "xmlbuilder": "^15.1.1"
